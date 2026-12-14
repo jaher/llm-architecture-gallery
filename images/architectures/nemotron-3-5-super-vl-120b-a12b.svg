@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1280" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="1280" fill="white"/>
+<text x="640" y="78" text-anchor="middle" font-size="64" font-weight="bold" fill="#1e90e8">Nemotron 3.5 Super VL</text>
+<text x="640" y="146" text-anchor="middle" font-size="64" font-weight="bold" fill="#1e90e8">120B-A12B</text>
+<rect x="310" y="220" width="660" height="870" rx="46" fill="#d9d9d9" stroke="black" stroke-width="2.5"/>
+<rect x="380" y="370" width="520" height="590" rx="40" fill="#6ea3cf"/>
+<line x1="640" y1="250" x2="640" y2="194" stroke="black" stroke-width="3"/><path d="M 631 208 L 640 190 L 649 208" fill="none" stroke="black" stroke-width="3"/>
+<rect x="470" y="254" width="340" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="285" text-anchor="middle" font-size="24" fill="black">Linear output layer</text>
+<line x1="640" y1="302" x2="640" y2="328" stroke="black" stroke-width="3"/>
+<rect x="490" y="328" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="359" text-anchor="middle" font-size="24" fill="black">Final norm</text>
+<rect x="490" y="410" width="300" height="48" rx="14" fill="#e8e8e8" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="441" text-anchor="middle" font-size="24" fill="black" font-weight="bold">MoE</text>
+<rect x="510" y="488" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="519" text-anchor="middle" font-size="24" fill="black">Norm</text>
+<rect x="430" y="570" width="420" height="116" rx="18" fill="#4d4d4d" stroke="black" stroke-width="2.5"/>
+<text x="640" y="614" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">Mostly Mamba-2 with eight GQA</text>
+<text x="640" y="644" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">layers</text>
+<rect x="510" y="720" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="751" text-anchor="middle" font-size="24" fill="black">Norm</text>
+<path d="M 770 434 H 854 V 744 H 770" fill="none" stroke="black" stroke-width="2.5"/>
+<circle cx="854" cy="434" r="6" fill="black"/><circle cx="854" cy="744" r="6" fill="black"/>
+<text x="322" y="1030" font-size="34" font-weight="bold" fill="#1e90e8">88 ×</text>
+<rect x="450" y="1008" width="380" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="1039" text-anchor="middle" font-size="24" fill="black">Token embedding layer</text>
+<rect x="490" y="1100" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="1131" text-anchor="middle" font-size="24" fill="black">Tokenized text</text>
+<line x1="640" y1="1100" x2="640" y2="1056" stroke="black" stroke-width="3"/>
+<text x="640" y="1262" text-anchor="middle" font-size="22">Sample input text</text>
+<line x1="308" y1="272" x2="470" y2="278" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="280" font-size="27" font-weight="bold" fill="black">Vocabulary size of</text>
+<text x="24" y="314" font-size="27" font-weight="bold"><tspan fill="#1e90e8">131,072</tspan><tspan fill="black"></tspan></text>
+<line x1="368" y1="462" x2="490" y2="434" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="470" font-size="27" font-weight="bold"><tspan fill="#1e90e8">120B</tspan><tspan fill="black"> total, 12B active</tspan></text>
+<text x="24" y="504" font-size="27" font-weight="bold"><tspan fill="#1e90e8">(10%</tspan><tspan fill="black"> active)</tspan></text>
+<line x1="278" y1="580" x2="430" y2="628" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="588" font-size="27" font-weight="bold" fill="black">KV cache / token</text>
+<text x="24" y="622" font-size="27" font-weight="bold"><tspan fill="#1e90e8">8 KiB</tspan><tspan fill="black"> (bf16)</tspan></text>
+<line x1="248" y1="910" x2="310" y2="888" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="918" font-size="27" font-weight="bold" fill="black">Context length</text>
+<text x="24" y="952" font-size="27" font-weight="bold"><tspan fill="#1e90e8">1M</tspan><tspan fill="black"> native</tspan></text>
+<line x1="188" y1="1152" x2="490" y2="1124" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="1160" font-size="27" font-weight="bold" fill="black">NVIDIA</text>
+<text x="24" y="1194" font-size="27" font-weight="bold"><tspan fill="#1e90e8">2026-10-15</tspan><tspan fill="black"></tspan></text>
+<rect x="1010" y="220" width="540" height="870" rx="42" fill="white" stroke="black" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+<line x1="850" y1="628" x2="1016" y2="310" stroke="black" stroke-width="3.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+<text x="1280.0" y="286" text-anchor="middle" font-size="32" font-weight="bold">Layer mix</text>
+<text x="1046" y="338" font-size="25">8 GQA + 40 Mamba-2 + 40 LatentMoE;</text>
+<text x="1046" y="374" font-size="25">GQA + MoE MTP predictor</text>
+<text x="1280.0" y="436" text-anchor="middle" font-size="32" font-weight="bold">Decoder</text>
+<text x="1046" y="488" font-size="25">Hybrid MoE</text>
+<text x="1280.0" y="550" text-anchor="middle" font-size="32" font-weight="bold">Highlight</text>
+<text x="1046" y="602" font-size="24">Routes each token to 22 of 512</text>
+<text x="1046" y="636" font-size="24">experts in a 1,024-dimensional</text>
+<text x="1046" y="670" font-size="24">latent space, alongside one shared</text>
+<text x="1046" y="704" font-size="24">expert at the full 4,096-dimensional</text>
+<text x="1046" y="738" font-size="24">width.</text>
+<text x="1280.0" y="1056" text-anchor="middle" font-size="20" fill="#888">generated diagram · data: LLM Architecture Gallery</text>
+</svg>

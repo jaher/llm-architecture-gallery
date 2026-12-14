@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1280" font-family="Helvetica, Arial, sans-serif">
+<rect width="1600" height="1280" fill="white"/>
+<text x="640" y="78" text-anchor="middle" font-size="64" font-weight="bold" fill="#1e90e8">Instella-MoE 16B-A3B</text>
+<rect x="310" y="152" width="660" height="938" rx="46" fill="#d9d9d9" stroke="black" stroke-width="2.5"/>
+<rect x="380" y="302" width="520" height="658" rx="40" fill="#6ea3cf"/>
+<line x1="640" y1="182" x2="640" y2="126" stroke="black" stroke-width="3"/><path d="M 631 140 L 640 122 L 649 140" fill="none" stroke="black" stroke-width="3"/>
+<rect x="470" y="186" width="340" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="217" text-anchor="middle" font-size="24" fill="black">Linear output layer</text>
+<line x1="640" y1="234" x2="640" y2="260" stroke="black" stroke-width="3"/>
+<rect x="490" y="260" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="291" text-anchor="middle" font-size="24" fill="black">Final norm</text>
+<rect x="490" y="342" width="300" height="48" rx="14" fill="#e8e8e8" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="373" text-anchor="middle" font-size="24" fill="black" font-weight="bold">MoE</text>
+<rect x="510" y="420" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="451" text-anchor="middle" font-size="24" fill="black">Norm</text>
+<rect x="430" y="502" width="420" height="86" rx="18" fill="#4d4d4d" stroke="black" stroke-width="2.5"/>
+<text x="640" y="546" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">Gated MLA with partial RoPE</text>
+<rect x="510" y="622" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="653" text-anchor="middle" font-size="24" fill="black">Norm</text>
+<path d="M 770 366 H 854 V 646 H 770" fill="none" stroke="black" stroke-width="2.5"/>
+<circle cx="854" cy="366" r="6" fill="black"/><circle cx="854" cy="646" r="6" fill="black"/>
+<text x="322" y="1030" font-size="34" font-weight="bold" fill="#1e90e8">54 ×</text>
+<rect x="450" y="1008" width="380" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="1039" text-anchor="middle" font-size="24" fill="black">Token embedding layer</text>
+<rect x="490" y="1100" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="640.0" y="1131" text-anchor="middle" font-size="24" fill="black">Tokenized text</text>
+<line x1="640" y1="1100" x2="640" y2="1056" stroke="black" stroke-width="3"/>
+<text x="640" y="1262" text-anchor="middle" font-size="22">Sample input text</text>
+<line x1="308" y1="204" x2="470" y2="210" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="212" font-size="27" font-weight="bold" fill="black">Vocabulary size of</text>
+<text x="24" y="246" font-size="27" font-weight="bold"><tspan fill="#1e90e8">128,896</tspan><tspan fill="black"></tspan></text>
+<line x1="368" y1="394" x2="490" y2="366" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="402" font-size="27" font-weight="bold"><tspan fill="#1e90e8">16B</tspan><tspan fill="black"> total, 2.8B active</tspan></text>
+<text x="24" y="436" font-size="27" font-weight="bold"><tspan fill="#1e90e8">(17.5%</tspan><tspan fill="black"> active)</tspan></text>
+<line x1="308" y1="497" x2="430" y2="545" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="505" font-size="27" font-weight="bold" fill="black">KV cache / token</text>
+<text x="24" y="539" font-size="27" font-weight="bold"><tspan fill="#1e90e8">28.6875 KiB</tspan><tspan fill="black"> (bf16)</tspan></text>
+<line x1="248" y1="910" x2="310" y2="888" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="918" font-size="27" font-weight="bold" fill="black">Context length</text>
+<text x="24" y="952" font-size="27" font-weight="bold"><tspan fill="#1e90e8">64k</tspan><tspan fill="black"> native</tspan></text>
+<line x1="188" y1="1152" x2="490" y2="1124" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="24" y="1160" font-size="27" font-weight="bold" fill="black">AMD</text>
+<text x="24" y="1194" font-size="27" font-weight="bold"><tspan fill="#1e90e8">2026-07-24</tspan><tspan fill="black"></tspan></text>
+<rect x="1010" y="152" width="540" height="938" rx="42" fill="white" stroke="black" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+<line x1="850" y1="545" x2="1016" y2="242" stroke="black" stroke-width="3.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+<text x="1280.0" y="218" text-anchor="middle" font-size="32" font-weight="bold">Layer mix</text>
+<text x="1046" y="270" font-size="25">27 gated MLA (1 dense FFN + 26</text>
+<text x="1046" y="306" font-size="25">MoE)</text>
+<text x="1280.0" y="368" text-anchor="middle" font-size="32" font-weight="bold">Decoder</text>
+<text x="1046" y="420" font-size="25">Sparse MoE</text>
+<text x="1280.0" y="482" text-anchor="middle" font-size="32" font-weight="bold">Highlight</text>
+<text x="1046" y="534" font-size="24">FarSkip-Collective feeds the full</text>
+<text x="1046" y="568" font-size="24">block input directly to the experts.</text>
+<text x="1046" y="602" font-size="24">The next layer can start attention</text>
+<text x="1046" y="636" font-size="24">once the attention and shared-expert</text>
+<text x="1046" y="670" font-size="24">outputs have been added to the</text>
+<text x="1046" y="704" font-size="24">residual, while the routed outputs</text>
+<text x="1046" y="738" font-size="24">are still being combined.</text>
+<text x="1280.0" y="1056" text-anchor="middle" font-size="20" fill="#888">generated diagram · data: LLM Architecture Gallery</text>
+</svg>
