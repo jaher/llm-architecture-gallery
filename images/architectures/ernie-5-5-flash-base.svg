@@ -1,62 +1,427 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1280" font-family="Helvetica, Arial, sans-serif">
-<rect width="1600" height="1280" fill="white"/>
-<text x="640" y="78" text-anchor="middle" font-size="64" font-weight="bold" fill="#1e90e8">ERNIE 5.5 Flash Base</text>
-<rect x="310" y="152" width="660" height="938" rx="46" fill="#d9d9d9" stroke="black" stroke-width="2.5"/>
-<rect x="380" y="302" width="520" height="658" rx="40" fill="#6ea3cf"/>
-<line x1="640" y1="182" x2="640" y2="126" stroke="black" stroke-width="3"/><path d="M 631 140 L 640 122 L 649 140" fill="none" stroke="black" stroke-width="3"/>
-<rect x="470" y="186" width="340" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="217" text-anchor="middle" font-size="24" fill="black">Linear output layer</text>
-<line x1="640" y1="234" x2="640" y2="260" stroke="black" stroke-width="3"/>
-<rect x="490" y="260" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="291" text-anchor="middle" font-size="24" fill="black">Final norm</text>
-<rect x="490" y="342" width="300" height="48" rx="14" fill="#e8e8e8" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="373" text-anchor="middle" font-size="24" fill="black" font-weight="bold">MoE</text>
-<rect x="510" y="420" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="451" text-anchor="middle" font-size="24" fill="black">Norm</text>
-<rect x="430" y="502" width="420" height="146" rx="18" fill="#4d4d4d" stroke="black" stroke-width="2.5"/>
-<text x="640" y="546" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">Gated HCA and MLA with</text>
-<text x="640" y="576" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">DeepSeek Sparse Attention,</text>
-<text x="640" y="606" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">VHA, and QK-Norm</text>
-<rect x="510" y="682" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="713" text-anchor="middle" font-size="24" fill="black">Norm</text>
-<path d="M 770 366 H 854 V 706 H 770" fill="none" stroke="black" stroke-width="2.5"/>
-<circle cx="854" cy="366" r="6" fill="black"/><circle cx="854" cy="706" r="6" fill="black"/>
-<text x="322" y="1030" font-size="34" font-weight="bold" fill="#1e90e8">86 ×</text>
-<rect x="450" y="1008" width="380" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="1039" text-anchor="middle" font-size="24" fill="black">Token embedding layer</text>
-<rect x="490" y="1100" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="1131" text-anchor="middle" font-size="24" fill="black">Tokenized text</text>
-<line x1="640" y1="1100" x2="640" y2="1056" stroke="black" stroke-width="3"/>
-<text x="640" y="1262" text-anchor="middle" font-size="22">Sample input text</text>
-<line x1="308" y1="204" x2="470" y2="210" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="212" font-size="27" font-weight="bold" fill="black">Vocabulary size of</text>
-<text x="24" y="246" font-size="27" font-weight="bold"><tspan fill="#1e90e8">201,216 (~201k)</tspan><tspan fill="black"></tspan></text>
-<line x1="368" y1="394" x2="490" y2="366" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="402" font-size="27" font-weight="bold"><tspan fill="#1e90e8">280B</tspan><tspan fill="black"> total, 14B active</tspan></text>
-<text x="24" y="436" font-size="27" font-weight="bold"><tspan fill="#1e90e8">(5.0%</tspan><tspan fill="black"> active)</tspan></text>
-<line x1="278" y1="527" x2="430" y2="575" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="535" font-size="27" font-weight="bold" fill="black">KV cache / token</text>
-<text x="24" y="569" font-size="27" font-weight="bold"><tspan fill="#1e90e8">8.54 KiB</tspan><tspan fill="black"> (bf16)</tspan></text>
-<line x1="248" y1="910" x2="310" y2="888" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="918" font-size="27" font-weight="bold" fill="black">Context length</text>
-<text x="24" y="952" font-size="27" font-weight="bold"><tspan fill="#1e90e8">1M</tspan><tspan fill="black"> native</tspan></text>
-<line x1="188" y1="1152" x2="490" y2="1124" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="1160" font-size="27" font-weight="bold" fill="black">Baidu</text>
-<text x="24" y="1194" font-size="27" font-weight="bold"><tspan fill="#1e90e8">2026-11-05</tspan><tspan fill="black"></tspan></text>
-<rect x="1010" y="152" width="540" height="938" rx="42" fill="white" stroke="black" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
-<line x1="850" y1="575" x2="1016" y2="242" stroke="black" stroke-width="3.5" stroke-dasharray="2 8" stroke-linecap="round"/>
-<text x="1280.0" y="218" text-anchor="middle" font-size="32" font-weight="bold">Layer mix</text>
-<text x="1046" y="270" font-size="25">37 HCA + 6 MLA/DSA; 1 dense FFN +</text>
-<text x="1046" y="306" font-size="25">42 latent MoE</text>
-<text x="1280.0" y="368" text-anchor="middle" font-size="32" font-weight="bold">Decoder</text>
-<text x="1046" y="420" font-size="25">Sparse MoE</text>
-<text x="1280.0" y="482" text-anchor="middle" font-size="32" font-weight="bold">Highlight</text>
-<text x="1046" y="534" font-size="24">Four-stream mHC surrounds attention</text>
-<text x="1046" y="568" font-size="24">and latent MoE. Two sigmoid routers</text>
-<text x="1046" y="602" font-size="24">select 10 of 512 routed experts,</text>
-<text x="1046" y="636" font-size="24">alongside one always-active shared</text>
-<text x="1046" y="670" font-size="24">expert. ECHO reuses the final</text>
-<text x="1046" y="704" font-size="24">backbone layer for multi-token</text>
-<text x="1046" y="738" font-size="24">prediction.</text>
-<text x="1280.0" y="1056" text-anchor="middle" font-size="20" fill="#888">generated diagram · data: LLM Architecture Gallery</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1650" font-family="Helvetica, Arial, sans-serif">
+<rect width="2000" height="1650" fill="white"/>
+<text x="760" y="82" text-anchor="middle" font-size="66" font-weight="bold" fill="#1e90e8">ERNIE 5.5 Flash Base</text>
+<rect x="430" y="182" width="660" height="1263" rx="48" fill="#d9d9d9" stroke="black" stroke-width="2.5"/>
+<rect x="585" y="220" width="350" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="256" text-anchor="middle" font-size="25" fill="black">Linear output layer</text>
+<line x1="760" y1="220" x2="760" y2="168" stroke="black" stroke-width="3"/><path d="M 760 168 L 766.1 181.7 L 753.9 181.7 Z" fill="black"/>
+<rect x="605" y="326" width="310" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="362" text-anchor="middle" font-size="25" fill="#1e90e8" font-weight="bold">Final pre-mix</text>
+<line x1="760" y1="326" x2="760" y2="278" stroke="black" stroke-width="3"/><path d="M 760 278 L 766.1 291.7 L 753.9 291.7 Z" fill="black"/>
+<rect x="500" y="422" width="520" height="893" rx="42" fill="#6ea3cf"/>
+<rect x="625" y="1212" width="270" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="1248" text-anchor="middle" font-size="25" fill="#1e90e8" font-weight="bold">mHC pre-mix</text>
+<rect x="545" y="909" width="430" height="248" rx="18" fill="#4d4d4d" stroke="black" stroke-width="2.5"/>
+<text x="760" y="951" text-anchor="middle" font-size="25" font-weight="bold" fill="#f2a49b">Hybrid compressed</text>
+<text x="760" y="985" text-anchor="middle" font-size="25" font-weight="bold" fill="#f2a49b">attention</text>
+<text x="760" y="1019" text-anchor="middle" font-size="25" font-weight="bold" fill="white">or</text>
+<text x="760" y="1053" text-anchor="middle" font-size="25" font-weight="bold" fill="#f2a49b">Multi-head latent</text>
+<text x="760" y="1087" text-anchor="middle" font-size="25" font-weight="bold" fill="#f2a49b">attention</text>
+<text x="760" y="1121" text-anchor="middle" font-size="25" font-weight="bold" fill="white">in 37:6 ratio</text>
+<rect x="625" y="800" width="270" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="836" text-anchor="middle" font-size="25" fill="#1e90e8" font-weight="bold">mHC post</text>
+<rect x="625" y="691" width="270" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="727" text-anchor="middle" font-size="25" fill="#1e90e8" font-weight="bold">mHC pre-mix</text>
+<rect x="605" y="576" width="310" height="54" rx="15" fill="#e3e3e3" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="612" text-anchor="middle" font-size="26" fill="black" font-weight="bold">MoE</text>
+<rect x="625" y="467" width="270" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="503" text-anchor="middle" font-size="25" fill="#1e90e8" font-weight="bold">mHC post</text>
+<line x1="760" y1="1212" x2="760" y2="1161" stroke="black" stroke-width="3"/><path d="M 760 1161 L 766.1 1174.7 L 753.9 1174.7 Z" fill="black"/>
+<line x1="760" y1="909" x2="760" y2="858" stroke="black" stroke-width="3"/><path d="M 760 858 L 766.1 871.7 L 753.9 871.7 Z" fill="black"/>
+<line x1="760" y1="800" x2="760" y2="749" stroke="black" stroke-width="3"/><path d="M 760 749 L 766.1 762.7 L 753.9 762.7 Z" fill="black"/>
+<line x1="760" y1="691" x2="760" y2="640" stroke="black" stroke-width="3"/><path d="M 760 640 L 766.1 653.7 L 753.9 653.7 Z" fill="black"/>
+<line x1="760" y1="576" x2="760" y2="525" stroke="black" stroke-width="3"/><path d="M 760 525 L 766.1 538.7 L 753.9 538.7 Z" fill="black"/>
+<line x1="760" y1="428" x2="760" y2="384" stroke="black" stroke-width="3"/><path d="M 760 384 L 766.1 397.7 L 753.9 397.7 Z" fill="black"/>
+<line x1="976" y1="1296" x2="976" y2="494" stroke="black" stroke-width="2.5"/>
+<line x1="760" y1="1296" x2="976" y2="1296" stroke="black" stroke-width="2.5"/><circle cx="760" cy="1296" r="7" fill="black"/>
+<line x1="976" y1="1239" x2="899" y2="1239" stroke="black" stroke-width="2.5"/><path d="M 899 1239 L 912.7 1232.9 L 912.7 1245.1 Z" fill="black"/>
+<circle cx="976" cy="1239" r="6" fill="black"/>
+<line x1="976" y1="827" x2="899" y2="827" stroke="black" stroke-width="2.5"/><path d="M 899 827 L 912.7 820.9 L 912.7 833.1 Z" fill="black"/>
+<circle cx="976" cy="827" r="6" fill="black"/>
+<line x1="976" y1="718" x2="899" y2="718" stroke="black" stroke-width="2.5"/><path d="M 899 718 L 912.7 711.9 L 912.7 724.1 Z" fill="black"/>
+<circle cx="976" cy="718" r="6" fill="black"/>
+<line x1="976" y1="494" x2="899" y2="494" stroke="black" stroke-width="2.5"/><path d="M 899 494 L 912.7 487.9 L 912.7 500.1 Z" fill="black"/>
+<circle cx="976" cy="494" r="6" fill="black"/>
+<text x="1002" y="1033" font-size="21" font-weight="bold" transform="rotate(-90 1002 1033)" text-anchor="middle">4× residual branches</text>
+<text x="438" y="1297" font-size="36" font-weight="bold" fill="#1e90e8">43 ×</text>
+<rect x="565" y="1353" width="390" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="1389" text-anchor="middle" font-size="25" fill="black">Token embedding layer</text>
+<line x1="760" y1="1353" x2="760" y2="1319" stroke="black" stroke-width="3"/><path d="M 760 1319 L 766.1 1332.7 L 753.9 1332.7 Z" fill="black"/>
+<rect x="605" y="1487" width="310" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="1523" text-anchor="middle" font-size="25" fill="black">Tokenized text</text>
+<line x1="760" y1="1487" x2="760" y2="1411" stroke="black" stroke-width="3"/><path d="M 760 1411 L 766.1 1424.7 L 753.9 1424.7 Z" fill="black"/>
+<line x1="760" y1="1603" x2="760" y2="1545" stroke="black" stroke-width="3"/><path d="M 760 1545 L 766.1 1558.7 L 753.9 1558.7 Z" fill="black"/>
+<text x="760" y="1643" text-anchor="middle" font-size="23">Sample input text</text>
+<line x1="301.0" y1="237" x2="585" y2="247" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="246" font-size="28" font-weight="bold"><tspan fill="black">Vocabulary size of</tspan></text>
+<text x="24" y="281" font-size="28" font-weight="bold"><tspan fill="#1e90e8">201k</tspan></text>
+<line x1="286.5" y1="585" x2="605" y2="606" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="594" font-size="28" font-weight="bold"><tspan fill="#1e90e8">512</tspan><tspan fill="black"> experts:</tspan></text>
+<text x="24" y="629" font-size="28" font-weight="bold"><tspan fill="#1e90e8">10</tspan><tspan fill="black"> routed</tspan></text>
+<text x="24" y="664" font-size="28" font-weight="bold"><tspan fill="black">+ </tspan><tspan fill="#1e90e8">1</tspan><tspan fill="black"> shared active</tspan></text>
+<line x1="185.0" y1="874" x2="545" y2="993" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="883" font-size="28" font-weight="bold"><tspan fill="#1e90e8">64</tspan><tspan fill="black"> Q heads</tspan></text>
+<text x="24" y="918" font-size="28" font-weight="bold"><tspan fill="#1e90e8">1</tspan><tspan fill="black"> KV heads</tspan></text>
+<line x1="243.0" y1="1239" x2="430" y2="1223" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="1248" font-size="28" font-weight="bold"><tspan fill="black">Context length</tspan></text>
+<text x="24" y="1283" font-size="28" font-weight="bold"><tspan fill="#1e90e8">1M</tspan><tspan fill="black"> native</tspan></text>
+<line x1="301.0" y1="1563" x2="565" y2="1380" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="1572" font-size="28" font-weight="bold"><tspan fill="black">Embedding</tspan></text>
+<text x="24" y="1607" font-size="28" font-weight="bold"><tspan fill="black">dimension of </tspan><tspan fill="#1e90e8">4,096</tspan></text>
+<rect x="268" y="911" width="205" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="370.5" y="947" text-anchor="middle" font-size="23" fill="black">QK-Norm</text>
+<line x1="473" y1="938" x2="541" y2="1015" stroke="black" stroke-width="3"/><path d="M 541 1015 L 527.3 1008.8 L 536.5 1000.7 Z" fill="black"/>
+<rect x="268" y="987" width="205" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="370.5" y="1023" text-anchor="middle" font-size="23" fill="black">RoPE</text>
+<line x1="473" y1="1014" x2="541" y2="1051" stroke="black" stroke-width="3"/><path d="M 541 1051 L 526.0 1049.8 L 531.9 1039.1 Z" fill="black"/>
+<rect x="1160" y="182" width="810" height="905" rx="44" fill="white" stroke="black" stroke-width="4" stroke-dasharray="0.1 11" stroke-linecap="round"/>
+<line x1="975" y1="1033" x2="1164" y2="292" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 10" stroke-linecap="round"/>
+<text x="1565.0" y="252" text-anchor="middle" font-size="34" font-weight="bold">Multi-head latent attention</text>
+<text x="1427" y="292" text-anchor="middle" font-size="21" fill="#777">Block 1</text>
+<text x="1607" y="292" text-anchor="middle" font-size="21" fill="#777">Block 2</text>
+<text x="1787" y="292" text-anchor="middle" font-size="21" fill="#777">Block 3</text>
+<text x="1367" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1367 391)">The</text>
+<text x="1412" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1412 391)">model</text>
+<text x="1457" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1457 391)">learns</text>
+<text x="1502" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1502 391)">to</text>
+<text x="1547" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1547 391)">attend</text>
+<text x="1592" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1592 391)">selectively</text>
+<text x="1637" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1637 391)">to</text>
+<text x="1682" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1682 391)">blocks</text>
+<text x="1727" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1727 391)">of</text>
+<text x="1772" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1772 391)">past</text>
+<text x="1817" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1817 391)">context</text>
+<text x="1862" y="391" font-size="20" text-anchor="start" transform="rotate(-90 1862 391)">tokens</text>
+<text x="1333" y="432" text-anchor="end" font-size="20">The</text>
+<rect x="1347" y="405" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="432.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1412.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1437" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1457.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1482" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1502.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1527" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="405" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="432.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="477" text-anchor="end" font-size="20">model</text>
+<rect x="1347" y="450" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="477.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="450" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1412.0" y="477.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1437" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1457.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1482" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1502.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1527" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="450" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="477.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="522" text-anchor="end" font-size="20">learns</text>
+<rect x="1347" y="495" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="522.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="495" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1412.0" y="522.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1437" y="495" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1457.0" y="522.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1482" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1502.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1527" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="495" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="522.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="567" text-anchor="end" font-size="20">to</text>
+<rect x="1347" y="540" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="567.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="540" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1412.0" y="567.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1437" y="540" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1457.0" y="567.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1482" y="540" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1502.0" y="567.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1527" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="540" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="567.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="612" text-anchor="end" font-size="20">attend</text>
+<rect x="1347" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1367.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1392" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1412.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1437" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1457.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1482" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1502.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1527" y="585" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1547.0" y="612.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1572" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="585" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="612.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="657" text-anchor="end" font-size="20">selectively</text>
+<rect x="1347" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1367.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1392" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1412.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1437" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1457.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1482" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1502.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1527" y="630" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1547.0" y="657.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1572" y="630" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1592.0" y="657.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1617" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="630" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="657.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="702" text-anchor="end" font-size="20">to</text>
+<rect x="1347" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1367.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1392" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1412.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1437" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1457.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1482" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1502.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1527" y="675" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1547.0" y="702.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1572" y="675" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1592.0" y="702.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1617" y="675" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1637.0" y="702.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1662" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="675" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="702.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="747" text-anchor="end" font-size="20">blocks</text>
+<rect x="1347" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1367.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1392" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1412.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1437" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1457.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1482" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1502.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1527" y="720" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1547.0" y="747.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1572" y="720" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1592.0" y="747.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1617" y="720" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1637.0" y="747.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1662" y="720" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1682.0" y="747.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1707" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1727.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1752" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="720" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="747.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="792" text-anchor="end" font-size="20">of</text>
+<rect x="1347" y="765" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="792.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="765" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1412.0" y="792.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1437" y="765" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1457.0" y="792.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1482" y="765" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1502.0" y="792.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1527" y="765" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="792.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="765" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="792.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="765" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="792.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="765" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="792.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="765" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1727.0" y="792.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1752" y="765" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1772.0" y="792.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1797" y="765" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="792.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="765" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="792.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="837" text-anchor="end" font-size="20">past</text>
+<rect x="1347" y="810" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="837.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="810" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1412.0" y="837.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1437" y="810" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1457.0" y="837.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1482" y="810" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1502.0" y="837.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1527" y="810" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="837.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="810" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="837.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="810" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="837.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="810" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="837.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="810" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1727.0" y="837.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1752" y="810" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1772.0" y="837.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1797" y="810" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1817.0" y="837.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1842" y="810" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="837.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="882" text-anchor="end" font-size="20">context</text>
+<rect x="1347" y="855" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="882.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="855" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1412.0" y="882.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1437" y="855" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1457.0" y="882.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1482" y="855" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1502.0" y="882.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1527" y="855" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="882.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="855" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="882.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="855" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="882.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="855" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="882.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="855" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1727.0" y="882.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1752" y="855" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1772.0" y="882.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1797" y="855" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1817.0" y="882.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1842" y="855" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1862.0" y="882.0" text-anchor="middle" font-size="20">0</text>
+<text x="1333" y="927" text-anchor="end" font-size="20">tokens</text>
+<rect x="1347" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1367.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1392" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1412.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1437" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1457.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1482" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1502.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1527" y="900" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1547.0" y="927.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1572" y="900" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1592.0" y="927.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1617" y="900" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1637.0" y="927.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1662" y="900" width="40" height="40" rx="7" fill="#f6c79b"/>
+<text x="1682.0" y="927.0" text-anchor="middle" font-size="20">0</text>
+<rect x="1707" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1727.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1752" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1772.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1797" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1817.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1842" y="900" width="40" height="40" rx="7" fill="#b9cfe6"/>
+<text x="1862.0" y="927.0" text-anchor="middle" font-size="20">1</text>
+<rect x="1342" y="850" width="185" height="50" rx="16" fill="none" stroke="#1e90e8" stroke-width="5"/>
+<rect x="1702" y="850" width="185" height="50" rx="16" fill="none" stroke="#1e90e8" stroke-width="5"/>
+<path d="M 1437 847 Q 1594.5 735 1752 841" fill="none" stroke="#1e90e8" stroke-width="5"/>
+<path d="M 1752 847 l -20 -4 l 8 18 Z" fill="#1e90e8"/>
+<text x="1565.0" y="989" text-anchor="middle" font-size="23">The current token attends to every token in selected</text>
+<text x="1565.0" y="1021" text-anchor="middle" font-size="23">complete blocks, plus visible tokens in its current</text>
+<text x="1565.0" y="1053" text-anchor="middle" font-size="23">incomplete block.</text>
+<text x="1976" y="1636" text-anchor="end" font-size="18" fill="#999">generated diagram · data: LLM Architecture Gallery</text>
+<rect x="1160" y="1121" width="810" height="503" rx="44" fill="white" stroke="black" stroke-width="4" stroke-dasharray="0.1 11" stroke-linecap="round"/>
+<text x="1565.0" y="1181" text-anchor="middle" font-size="34" font-weight="bold"><tspan fill="#1e90e8">Single-Pass</tspan><tspan> mHC</tspan></text>
+<rect x="1189" y="1234" width="212" height="150" rx="16" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="1295.0" y="1276" text-anchor="middle" font-size="22" font-weight="bold" fill="#1e90e8">Previous pre-mix</text>
+<text x="1295.0" y="1312" text-anchor="middle" font-size="20">(4 to 1)</text>
+<rect x="1459" y="1234" width="212" height="150" rx="16" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="1565.0" y="1276" text-anchor="middle" font-size="22" font-weight="bold" fill="black">RMSNorm + sublayer</text>
+<text x="1565.0" y="1312" text-anchor="middle" font-size="20">(attention or MoE)</text>
+<rect x="1729" y="1234" width="212" height="150" rx="16" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="1835.0" y="1276" text-anchor="middle" font-size="26" font-weight="bold" fill="#1e90e8">mHC post</text>
+<text x="1835.0" y="1312" text-anchor="middle" font-size="20">+ residual</text>
+<line x1="1401" y1="1309" x2="1455" y2="1309" stroke="black" stroke-width="3"/><path d="M 1455 1309 L 1441.3 1315.1 L 1441.3 1302.9 Z" fill="black"/>
+<line x1="1671" y1="1309" x2="1725" y2="1309" stroke="black" stroke-width="3"/><path d="M 1725 1309 L 1711.3 1315.1 L 1711.3 1302.9 Z" fill="black"/>
+<line x1="1143" y1="1262" x2="1189" y2="1262" stroke="black" stroke-width="2.5"/><circle cx="1139" cy="1262" r="6" fill="black"/>
+<line x1="1941" y1="1262" x2="1987" y2="1262" stroke="black" stroke-width="2.5"/><circle cx="1991" cy="1262" r="6" fill="black"/>
+<line x1="1143" y1="1294" x2="1189" y2="1294" stroke="black" stroke-width="2.5"/><circle cx="1139" cy="1294" r="6" fill="black"/>
+<line x1="1941" y1="1294" x2="1987" y2="1294" stroke="black" stroke-width="2.5"/><circle cx="1991" cy="1294" r="6" fill="black"/>
+<line x1="1143" y1="1326" x2="1189" y2="1326" stroke="black" stroke-width="2.5"/><circle cx="1139" cy="1326" r="6" fill="black"/>
+<line x1="1941" y1="1326" x2="1987" y2="1326" stroke="black" stroke-width="2.5"/><circle cx="1991" cy="1326" r="6" fill="black"/>
+<line x1="1143" y1="1358" x2="1189" y2="1358" stroke="black" stroke-width="2.5"/><circle cx="1139" cy="1358" r="6" fill="black"/>
+<line x1="1941" y1="1358" x2="1987" y2="1358" stroke="black" stroke-width="2.5"/><circle cx="1991" cy="1358" r="6" fill="black"/>
+<text x="1565.0" y="1439" text-anchor="middle" font-size="27" font-weight="bold">with <tspan fill="#1e90e8">4</tspan> parallel residual streams</text>
+<text x="1565.0" y="1481" text-anchor="middle" font-size="23">Each sublayer computes pre-mix weights</text>
+<text x="1565.0" y="1514" text-anchor="middle" font-size="23">for the next sublayer.</text>
 </svg>

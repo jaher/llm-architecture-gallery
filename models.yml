@@ -26,6 +26,36 @@ DeepSeek-V4.1-Flash-1214:
   cache_note: growing global cache only
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 5120
+    num_layers: 40
+    num_attention_heads: 64
+    num_kv_heads: 1
+    head_dim: 512
+    moe_intermediate_size: 2304
+    num_experts: 384
+    experts_per_tok: 6
+    shared_experts: 1
+    vocab_size_cfg: 129280
+    max_position_embeddings: 1048576
+    sliding_window: 128
+    q_lora_rank: 1280
+    qk_rope_head_dim: 64
+    index_topk: 512
+    index_n_heads: 32
+    hc_mult: 4
+    mtp_layers: 3
+    rope_theta: 10000
+    norm_type: RMSNorm
+    rope_type: yarn
+    model_type: deepseek_v41
+    config_source: huggingface-config
+    gated_residual: true
+    residual_kind: mhc
+    qk_norm: false
+    rope_variant: YaRN RoPE
+    engram: true
+  config_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/config.json
   slug: deepseek-v4-1-flash-1214
   image: images/architectures/deepseek-v4-1-flash-1214.svg
 Qwen4 35B-A3B:
@@ -54,6 +84,41 @@ Qwen4 35B-A3B:
   cache_note: main keys and values plus pooled indexer keys
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 2048
+    num_layers: 40
+    num_attention_heads: 16
+    num_kv_heads: 2
+    head_dim: 256
+    moe_intermediate_size: 512
+    num_experts: 256
+    experts_per_tok: 8
+    vocab_size_cfg: 248320
+    max_position_embeddings: 1048576
+    index_topk: 2048
+    index_n_heads: 4
+    linear_num_key_heads: 16
+    linear_num_value_heads: 32
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    hc_mult: 4
+    mtp_layers: 1
+    partial_rotary_factor: 0.25
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 30
+      full_attention: 10
+    rope_type: default
+    model_type: qwen4_moe
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: true
+    residual_kind: gr
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/config.json
   slug: qwen4-35b-a3b
   image: images/architectures/qwen4-35b-a3b.svg
 MiniMax M4 2.74T-A66B:
@@ -82,6 +147,14 @@ MiniMax M4 2.74T-A66B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    num_experts: 384
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: YaRN RoPE
+    engram: false
+    norm_type: RMSNorm
   slug: minimax-m4-2-74t-a66b
   image: images/architectures/minimax-m4-2-74t-a66b.svg
 OpenEuroLLM Prelude 9B:
@@ -110,6 +183,27 @@ OpenEuroLLM Prelude 9B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 4096
+    num_layers: 36
+    num_attention_heads: 32
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 12288
+    vocab_size_cfg: 262145
+    max_position_embeddings: 262144
+    rope_theta: 20000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      full_attention: 36
+    rope_type: default
+    model_type: qwen3
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/openeurollm/prelude-base/raw/main/config.json
   slug: openeurollm-prelude-9b
   image: images/architectures/openeurollm-prelude-9b.svg
 InfiX-V1 209B-A14B:
@@ -138,6 +232,34 @@ InfiX-V1 209B-A14B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 4096
+    num_layers: 42
+    num_attention_heads: 64
+    num_kv_heads: 4
+    head_dim: 128
+    intermediate_size: 15488
+    moe_intermediate_size: 1408
+    num_experts: 288
+    experts_per_tok: 13
+    vocab_size_cfg: 129280
+    max_position_embeddings: 262144
+    sliding_window: 512
+    first_k_dense_replace: 1
+    partial_rotary_factor: 0.5
+    rope_theta: 10000000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      full_attention: 12
+      sliding_attention: 30
+    model_type: infix_v1
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/InfiX-ai/InfiX-V1-base/raw/main/config.json
   slug: infix-v1-209b-a14b
   image: images/architectures/infix-v1-209b-a14b.svg
 DR-Tulu2 4B:
@@ -167,6 +289,34 @@ DR-Tulu2 4B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 2560
+    num_layers: 32
+    num_attention_heads: 16
+    num_kv_heads: 4
+    head_dim: 256
+    intermediate_size: 9216
+    vocab_size_cfg: 248320
+    max_position_embeddings: 262144
+    linear_num_key_heads: 16
+    linear_num_value_heads: 32
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    mtp_layers: 1
+    partial_rotary_factor: 0.25
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 24
+      full_attention: 8
+    rope_type: default
+    model_type: qwen3_5
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/config.json
   slug: dr-tulu2-4b
   image: images/architectures/dr-tulu2-4b.svg
 Amazon Ergo 1.1T-A55B:
@@ -196,6 +346,28 @@ Amazon Ergo 1.1T-A55B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 8192
+    num_layers: 64
+    num_attention_heads: 64
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 4096
+    moe_intermediate_size: 4096
+    num_experts: 256
+    experts_per_tok: 8
+    vocab_size_cfg: 262144
+    max_position_embeddings: 1048576
+    rope_theta: 1000000.0
+    norm_type: RMSNorm
+    model_type: ergo
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/Amazon-FMR/Ergo/raw/main/config.json
   slug: amazon-ergo-1-1t-a55b
   image: images/architectures/amazon-ergo-1-1t-a55b.svg
 Olmicro 2.7B:
@@ -224,6 +396,30 @@ Olmicro 2.7B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 1536
+    num_layers: 30
+    num_attention_heads: 16
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 12288
+    vocab_size_cfg: 100352
+    max_position_embeddings: 65536
+    linear_num_key_heads: 16
+    linear_num_value_heads: 16
+    linear_key_head_dim: 128
+    linear_value_head_dim: 256
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 24
+      full_attention: 6
+    model_type: olmicro
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/allenai/olmicro-2.7b-base/raw/main/config.json
   slug: olmicro-2-7b
   image: images/architectures/olmicro-2-7b.svg
 GigaChat 4 708B-A41B:
@@ -252,6 +448,39 @@ GigaChat 4 708B-A41B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 7168
+    num_layers: 64
+    num_attention_heads: 64
+    num_kv_heads: 64
+    head_dim: 64
+    intermediate_size: 18432
+    moe_intermediate_size: 2048
+    num_experts: 256
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 128256
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 1536
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 128
+    index_topk: 2048
+    index_n_heads: 64
+    linear_num_key_heads: 32
+    linear_num_value_heads: 64
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    first_k_dense_replace: 3
+    mtp_layers: 1
+    rope_theta: 100000.0
+    norm_type: RMSNorm
+    model_type: gigachat4
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    engram: false
+  config_url: https://huggingface.co/ai-sage/GigaChat4-708B-A41B/raw/main/config.json
   slug: gigachat-4-708b-a41b
   image: images/architectures/gigachat-4-708b-a41b.svg
 GLM-5.4:
@@ -282,6 +511,11 @@ GLM-5.4:
   cache_note: growing prefix only, estimated from GLM-5 widths
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    gated_residual: false
+    qk_norm: false
+    engram: false
+    norm_type: RMSNorm
   slug: glm-5-4
   image: images/architectures/glm-5-4.svg
 Tencent Hy4 770B-A49B:
@@ -311,6 +545,39 @@ Tencent Hy4 770B-A49B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 6144
+    num_layers: 78
+    num_attention_heads: 64
+    num_kv_heads: 8
+    head_dim: 64
+    intermediate_size: 18432
+    moe_intermediate_size: 2048
+    num_experts: 256
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 120832
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 2048
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 192
+    index_topk: 2048
+    index_n_heads: 32
+    hc_mult: 4
+    first_k_dense_replace: 1
+    mtp_layers: 0
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      deepseek_sparse_attention: 78
+    rope_type: default
+    model_type: hy_v4_vl
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    engram: false
+  config_url: https://huggingface.co/tencent/Hy4/raw/main/config.json
   slug: tencent-hy4-770b-a49b
   image: images/architectures/tencent-hy4-770b-a49b.svg
 Inkling 2 Mini:
@@ -339,6 +606,27 @@ Inkling 2 Mini:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 2304
+    num_layers: 24
+    num_attention_heads: 24
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 1152
+    num_experts: 128
+    experts_per_tok: 8
+    shared_experts: 0
+    vocab_size_cfg: 201024
+    max_position_embeddings: 1048576
+    sliding_window: 1024
+    rope_theta: 1000000.0
+    norm_type: RMSNorm
+    model_type: inkling2_loop
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    engram: false
+  config_url: https://huggingface.co/thinkingmachines/Inkling-2-Mini/raw/main/config.json
   slug: inkling-2-mini
   image: images/architectures/inkling-2-mini.svg
 Olala v1.0 Mini 7A1B:
@@ -367,6 +655,28 @@ Olala v1.0 Mini 7A1B:
   cache_note: rank-4 factorized cache
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 1536
+    num_layers: 36
+    num_attention_heads: 48
+    num_kv_heads: 0
+    head_dim: 128
+    intermediate_size: 3840
+    num_experts: 256
+    experts_per_tok: 6
+    vocab_size_cfg: 151936
+    max_position_embeddings: 100000
+    sliding_window: 65536
+    rope_theta: 0.0
+    model_type: olala
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B/raw/main/config.json
   slug: olala-v1-0-mini-7a1b
   image: images/architectures/olala-v1-0-mini-7a1b.svg
 Marin Mochi 535B-A23B:
@@ -396,6 +706,28 @@ Marin Mochi 535B-A23B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 6144
+    num_layers: 48
+    num_attention_heads: 48
+    num_kv_heads: 12
+    head_dim: 128
+    moe_intermediate_size: 3072
+    num_experts: 384
+    experts_per_tok: 8
+    shared_experts: 2
+    vocab_size_cfg: 128256
+    max_position_embeddings: 65536
+    sliding_window: 2048
+    rope_theta: 10000.0
+    norm_type: RMSNorm
+    model_type: grug_moe
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/open-athena/Marin-Mochi-535B-A23B/raw/main/config.json
   slug: marin-mochi-535b-a23b
   image: images/architectures/marin-mochi-535b-a23b.svg
 Tencent Hy4-flash 220B-A12B:
@@ -425,6 +757,40 @@ Tencent Hy4-flash 220B-A12B:
   cache_note: growing global cache only
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 3072
+    num_layers: 42
+    num_attention_heads: 32
+    num_kv_heads: 32
+    head_dim: 64
+    intermediate_size: 13824
+    moe_intermediate_size: 1536
+    num_experts: 512
+    experts_per_tok: 16
+    shared_experts: 1
+    vocab_size_cfg: 120832
+    max_position_embeddings: 1048576
+    sliding_window: 512
+    kv_lora_rank: 512
+    q_lora_rank: 1024
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 192
+    index_topk: 2048
+    index_n_heads: 16
+    hc_mult: 4
+    first_k_dense_replace: 1
+    mtp_layers: 0
+    rope_theta: 10000
+    norm_type: RMSNorm
+    layer_type_counts:
+      deepseek_sparse_attention: 12
+      sliding_attention: 30
+    model_type: hy_v4_flash
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    engram: true
+  config_url: https://huggingface.co/tencent/Hy4-flash/raw/main/config.json
   slug: tencent-hy4-flash-220b-a12b
   image: images/architectures/tencent-hy4-flash-220b-a12b.svg
 Datology XL 30B-A3B:
@@ -453,6 +819,12 @@ Datology XL 30B-A3B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    gated_residual: false
+    qk_norm: true
+    rope_variant: RoPE
+    engram: false
+    norm_type: RMSNorm
   slug: datology-xl-30b-a3b
   image: images/architectures/datology-xl-30b-a3b.svg
 Inkling 2 Small:
@@ -480,6 +852,27 @@ Inkling 2 Small:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 4608
+    num_layers: 48
+    num_attention_heads: 48
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 2304
+    num_experts: 384
+    experts_per_tok: 8
+    shared_experts: 0
+    vocab_size_cfg: 201024
+    max_position_embeddings: 1048576
+    sliding_window: 1024
+    rope_theta: 1000000.0
+    norm_type: RMSNorm
+    model_type: inkling2
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    engram: false
+  config_url: https://huggingface.co/thinkingmachines/Inkling-2-Small/raw/main/config.json
   slug: inkling-2-small
   image: images/architectures/inkling-2-small.svg
 Nous Research Arete 27B:
@@ -508,6 +901,34 @@ Nous Research Arete 27B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 5120
+    num_layers: 64
+    num_attention_heads: 24
+    num_kv_heads: 4
+    head_dim: 256
+    intermediate_size: 17408
+    vocab_size_cfg: 248320
+    max_position_embeddings: 262144
+    linear_num_key_heads: 16
+    linear_num_value_heads: 48
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    mtp_layers: 0
+    partial_rotary_factor: 0.25
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 48
+      full_attention: 16
+    rope_type: default
+    model_type: qwen3_5
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/NousResearch/Arete-27B/raw/main/config.json
   slug: nous-research-arete-27b
   image: images/architectures/nous-research-arete-27b.svg
 ERNIE 5.5 Flash Base:
@@ -544,6 +965,39 @@ ERNIE 5.5 Flash Base:
     cache estimate is shown.
   weight_note: Uses the advertised 280B backbone parameter count, excluding the additional 0.36B ECHO parameters.
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 43
+    num_attention_heads: 64
+    num_kv_heads: 1
+    head_dim: 512
+    intermediate_size: 14336
+    moe_intermediate_size: 2048
+    num_experts: 512
+    experts_per_tok: 10
+    shared_experts: 1
+    vocab_size_cfg: 201216
+    max_position_embeddings: 1048576
+    sliding_window: 128
+    kv_lora_rank: 512
+    q_lora_rank: 1024
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 448
+    index_topk: 2048
+    index_n_heads: 64
+    hc_mult: 4
+    first_k_dense_replace: 1
+    mtp_layers: 1
+    rope_theta: 8000000
+    norm_type: RMSNorm
+    model_type: ernie5_5_moe
+    config_source: huggingface-config
+    gated_residual: true
+    residual_kind: mhc
+    qk_norm: true
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/baidu/ERNIE-5.5-Flash-Base/raw/main/config.json
   slug: ernie-5-5-flash-base
   image: images/architectures/ernie-5-5-flash-base.svg
 Kimi K3.1 Pro:
@@ -576,6 +1030,34 @@ Kimi K3.1 Pro:
     estimated in bf16. Top-2,048 selection limits attention work, not stored history. Fixed KDA state is excluded.
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 7168
+    num_layers: 93
+    num_attention_heads: 96
+    num_kv_heads: 96
+    head_dim: 128
+    intermediate_size: 33792
+    moe_intermediate_size: 3072
+    num_experts: 896
+    experts_per_tok: 16
+    shared_experts: 2
+    vocab_size_cfg: 163840
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 1536
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 128
+    index_topk: 2048
+    first_k_dense_replace: 1
+    mtp_layers: 0
+    norm_type: RMSNorm
+    model_type: kimi_k31
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/config.json
   slug: kimi-k3-1-pro
   image: images/architectures/kimi-k3-1-pro.svg
 LongCat-2.5 1.6T-A48B:
@@ -604,6 +1086,30 @@ LongCat-2.5 1.6T-A48B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 8192
+    num_layers: 38
+    num_attention_heads: 64
+    intermediate_size: 12288
+    num_experts: 768
+    vocab_size_cfg: 163840
+    max_position_embeddings: 524288
+    kv_lora_rank: 512
+    q_lora_rank: 1536
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 128
+    index_topk: 2048
+    index_n_heads: 32
+    rope_theta: 1000000.0
+    norm_type: RMSNorm
+    rope_type: deepseek_yarn
+    model_type: pro_v
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/meituan-longcat/LongCat-2.5/raw/main/config.json
   slug: longcat-2-5-1-6t-a48b
   image: images/architectures/longcat-2-5-1-6t-a48b.svg
 Mistral Large 4:
@@ -632,6 +1138,37 @@ Mistral Large 4:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 6144
+    num_layers: 72
+    num_attention_heads: 64
+    num_kv_heads: 64
+    head_dim: 64
+    intermediate_size: 24576
+    moe_intermediate_size: 6144
+    num_experts: 128
+    experts_per_tok: 4
+    shared_experts: 1
+    vocab_size_cfg: 204800
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 64
+    index_topk: 2048
+    index_n_heads: 32
+    first_k_dense_replace: 1
+    rope_theta: 10000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      indexed_attention: 72
+    rope_type: yarn
+    model_type: mistral_large4
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/raw/main/config.json
   slug: mistral-large-4
   image: images/architectures/mistral-large-4.svg
 LFM3 1.7B:
@@ -660,6 +1197,30 @@ LFM3 1.7B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2048
+    num_layers: 24
+    num_attention_heads: 16
+    num_kv_heads: 4
+    head_dim: 128
+    intermediate_size: 7680
+    vocab_size_cfg: 128000
+    max_position_embeddings: 262144
+    sliding_window: 256
+    partial_rotary_factor: 0.5
+    rope_theta: 1000000.0
+    layer_type_counts:
+      conv: 13
+      full_attention: 6
+      sliding_attention: 5
+    model_type: lfm3
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/LiquidAI/LFM3-1.7B/raw/main/config.json
   slug: lfm3-1-7b
   image: images/architectures/lfm3-1-7b.svg
 Nanbeige 4.3 33B:
@@ -686,6 +1247,24 @@ Nanbeige 4.3 33B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 7168
+    num_layers: 52
+    num_attention_heads: 56
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 22016
+    vocab_size_cfg: 166912
+    max_position_embeddings: 524288
+    rope_theta: 120000000
+    norm_type: RMSNorm
+    model_type: llama
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/Nanbeige/Nanbeige4.3-33B/raw/main/config.json
   slug: nanbeige-4-3-33b
   image: images/architectures/nanbeige-4-3-33b.svg
 Domyn Edge 3.93B:
@@ -715,6 +1294,28 @@ Domyn Edge 3.93B:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 2560
+    num_layers: 36
+    num_attention_heads: 32
+    num_kv_heads: 8
+    intermediate_size: 9728
+    vocab_size_cfg: 115272
+    max_position_embeddings: 262144
+    sliding_window: 1025
+    rope_theta: 10000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      full_attention: 12
+      sliding_attention: 24
+    rope_type: default
+    model_type: domynedge
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/domyn/Domyn-Edge-Base/raw/main/config.json
   slug: domyn-edge-3-93b
   image: images/architectures/domyn-edge-3-93b.svg
 MiniMax M3.1-Flash 428B:
@@ -745,6 +1346,28 @@ MiniMax M3.1-Flash 428B:
   cache_note: Main GQA key/value payload only. Sparse-index metadata and the DSpark draft cache are excluded.
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 6144
+    num_layers: 60
+    num_attention_heads: 64
+    num_kv_heads: 4
+    head_dim: 128
+    intermediate_size: 3072
+    num_experts: 128
+    experts_per_tok: 4
+    shared_experts: 1
+    vocab_size_cfg: 200064
+    max_position_embeddings: 1048576
+    partial_rotary_factor: 0.5
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    model_type: minimax_m3_vl
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/raw/main/config.json
   slug: minimax-m3-1-flash-428b
   image: images/architectures/minimax-m3-1-flash-428b.svg
 Recursive Flint 40B-A2.5B:
@@ -773,6 +1396,32 @@ Recursive Flint 40B-A2.5B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2048
+    num_layers: 49
+    num_attention_heads: 32
+    num_kv_heads: 4
+    head_dim: 128
+    intermediate_size: 6144
+    moe_intermediate_size: 512
+    num_experts: 256
+    experts_per_tok: 6
+    vocab_size_cfg: 150144
+    max_position_embeddings: 262144
+    sliding_window: 513
+    rope_theta: 10000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      full_attention: 14
+      sliding_attention: 35
+    model_type: flint
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/RecursiveSI/flint/raw/main/config.json
   slug: recursive-flint-40b-a2-5b
   image: images/architectures/recursive-flint-40b-a2-5b.svg
 DeepSeek-V4.1-Flash-1017:
@@ -801,6 +1450,36 @@ DeepSeek-V4.1-Flash-1017:
   cache_note: growing global cache only
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 5120
+    num_layers: 40
+    num_attention_heads: 64
+    num_kv_heads: 1
+    head_dim: 512
+    moe_intermediate_size: 2304
+    num_experts: 384
+    experts_per_tok: 6
+    shared_experts: 1
+    vocab_size_cfg: 129280
+    max_position_embeddings: 1048576
+    sliding_window: 128
+    q_lora_rank: 1280
+    qk_rope_head_dim: 64
+    index_topk: 512
+    index_n_heads: 32
+    hc_mult: 4
+    mtp_layers: 3
+    rope_theta: 10000
+    norm_type: RMSNorm
+    rope_type: yarn
+    model_type: deepseek_v41
+    config_source: huggingface-config
+    gated_residual: true
+    residual_kind: mhc
+    qk_norm: false
+    rope_variant: YaRN RoPE
+    engram: true
+  config_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/raw/main/config.json
   slug: deepseek-v4-1-flash-1017
   image: images/architectures/deepseek-v4-1-flash-1017.svg
 Reflection Beam 501B:
@@ -829,6 +1508,31 @@ Reflection Beam 501B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 5120
+    num_layers: 52
+    num_attention_heads: 48
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 20480
+    moe_intermediate_size: 2560
+    num_experts: 256
+    experts_per_tok: 8
+    vocab_size_cfg: 151936
+    max_position_embeddings: 1048576
+    sliding_window: 512
+    rope_theta: 10000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      sliding_attention: 43
+      full_attention: 9
+    model_type: beam
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/reflection/Beam-1.0-501B-A23B/raw/main/config.json
   slug: reflection-beam-501b
   image: images/architectures/reflection-beam-501b.svg
 Dory1.0 4B:
@@ -861,6 +1565,29 @@ Dory1.0 4B:
     reduces the full-retention estimate to 144 KiB per token.
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2560
+    num_layers: 72
+    num_attention_heads: 16
+    num_kv_heads: 4
+    head_dim: 256
+    intermediate_size: 7168
+    vocab_size_cfg: 131072
+    max_position_embeddings: 262144
+    sliding_window: 1024
+    partial_rotary_factor: 1.0
+    rope_theta: 10000
+    layer_type_counts:
+      sliding_attention: 27
+      mlp: 36
+      full_attention: 9
+    model_type: dory
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16/raw/main/config.json
   slug: dory1-0-4b
   image: images/architectures/dory1-0-4b.svg
 Nemotron 3.5 Super VL 120B-A12B:
@@ -890,6 +1617,27 @@ Nemotron 3.5 Super VL 120B-A12B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_attention_heads: 32
+    num_kv_heads: 2
+    head_dim: 128
+    intermediate_size: 2688
+    moe_intermediate_size: 2688
+    num_experts: 512
+    experts_per_tok: 22
+    shared_experts: 1
+    vocab_size_cfg: 131072
+    max_position_embeddings: 1048576
+    mtp_layers: 1
+    model_type: nemotron_h_omni
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4/raw/main/config.json
   slug: nemotron-3-5-super-vl-120b-a12b
   image: images/architectures/nemotron-3-5-super-vl-120b-a12b.svg
 Muse Spark Open 816B-A42B:
@@ -918,6 +1666,13 @@ Muse Spark Open 816B-A42B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/raw/main/config.json
   slug: muse-spark-open-816b-a42b
   image: images/architectures/muse-spark-open-816b-a42b.svg
 Ling 3.1 Flash:
@@ -946,6 +1701,35 @@ Ling 3.1 Flash:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 72
+    num_attention_heads: 64
+    num_kv_heads: 64
+    head_dim: 128
+    intermediate_size: 10240
+    moe_intermediate_size: 1280
+    num_experts: 512
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 157184
+    max_position_embeddings: 262144
+    kv_lora_rank: 512
+    q_lora_rank: 1536
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 128
+    first_k_dense_replace: 4
+    mtp_layers: 1
+    partial_rotary_factor: 0.5
+    rope_theta: 6000000
+    norm_type: RMSNorm
+    model_type: bailing_hybrid
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/inclusionAI/Ling-3.1-flash/raw/main/config.json
   slug: ling-3-1-flash
   image: images/architectures/ling-3-1-flash.svg
 Kolibri-1 78B:
@@ -974,6 +1758,31 @@ Kolibri-1 78B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2560
+    num_layers: 50
+    num_attention_heads: 48
+    num_kv_heads: 4
+    head_dim: 128
+    moe_intermediate_size: 512
+    num_experts: 384
+    experts_per_tok: 6
+    vocab_size_cfg: 128000
+    max_position_embeddings: 262144
+    sliding_window: 513
+    rope_theta: 10000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      sliding_attention: 40
+      full_attention: 10
+    model_type: kolibri1
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/Aleph-Alpha/Kolibri-1/raw/main/config.json
   slug: kolibri-1-78b
   image: images/architectures/kolibri-1-78b.svg
 Naive-N0.5-Flash 309B:
@@ -1006,6 +1815,31 @@ Naive-N0.5-Flash 309B:
     in bf16. Sliding-window eviction is not applied.
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 48
+    num_attention_heads: 64
+    num_kv_heads: 4
+    head_dim: 192
+    intermediate_size: 16384
+    moe_intermediate_size: 2048
+    num_experts: 256
+    experts_per_tok: 8
+    vocab_size_cfg: 152576
+    max_position_embeddings: 1048576
+    sliding_window: 128
+    index_n_heads: 16
+    partial_rotary_factor: 0.334
+    rope_theta: 10000000
+    rope_type: default
+    model_type: naive_n05_flash
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: Partial RoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/NaiveAI/Naive-N0.5-Flash/raw/main/config.json
   slug: naive-n0-5-flash-309b
   image: images/architectures/naive-n0-5-flash-309b.svg
 Ember-1:
@@ -1036,6 +1870,33 @@ Ember-1:
   cache_note: null
   weight_note: Parameter count and cache geometry follow the published Kimi K3 base architecture.
   source: upstream-repo
+  internals:
+    hidden_size: 7168
+    num_layers: 93
+    num_attention_heads: 96
+    num_kv_heads: 96
+    head_dim: 128
+    intermediate_size: 33792
+    moe_intermediate_size: 3072
+    num_experts: 896
+    experts_per_tok: 16
+    shared_experts: 2
+    vocab_size_cfg: 163840
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 1536
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 128
+    first_k_dense_replace: 1
+    mtp_layers: 0
+    norm_type: RMSNorm
+    model_type: kimi_k3
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/moonshotai/Kimi-K3/raw/main/config.json
   slug: ember-1
   image: images/architectures/ember-1.svg
 Xiaomi MiMo-V2.6-Pro-RL 1.02T:
@@ -1064,6 +1925,30 @@ Xiaomi MiMo-V2.6-Pro-RL 1.02T:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 6144
+    num_layers: 70
+    num_attention_heads: 128
+    num_kv_heads: 8
+    head_dim: 192
+    intermediate_size: 16384
+    moe_intermediate_size: 2048
+    num_experts: 384
+    experts_per_tok: 8
+    vocab_size_cfg: 152576
+    max_position_embeddings: 1048576
+    sliding_window: 128
+    partial_rotary_factor: 0.334
+    rope_theta: 10000000
+    rope_type: default
+    model_type: mimo_v2
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: Partial RoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/raw/main/config.json
   slug: xiaomi-mimo-v2-6-pro-rl-1-02t
   image: images/architectures/xiaomi-mimo-v2-6-pro-rl-1-02t.svg
 Xiaomi MiMo-V2.6-Flash-RL 309B:
@@ -1092,6 +1977,31 @@ Xiaomi MiMo-V2.6-Flash-RL 309B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 48
+    num_attention_heads: 64
+    num_kv_heads: 4
+    head_dim: 192
+    intermediate_size: 16384
+    moe_intermediate_size: 2048
+    num_experts: 256
+    experts_per_tok: 8
+    vocab_size_cfg: 152576
+    max_position_embeddings: 1048576
+    sliding_window: 128
+    mtp_layers: 3
+    partial_rotary_factor: 0.334
+    rope_theta: 10000000.0
+    rope_type: default
+    model_type: mimo_v2
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: Partial RoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/raw/main/config.json
   slug: xiaomi-mimo-v2-6-flash-rl-309b
   image: images/architectures/xiaomi-mimo-v2-6-flash-rl-309b.svg
 AliceAI-Foundation 80B-A3B-Base:
@@ -1120,6 +2030,36 @@ AliceAI-Foundation 80B-A3B-Base:
   cache_note: null
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 2048
+    num_layers: 48
+    num_attention_heads: 16
+    num_kv_heads: 2
+    head_dim: 256
+    moe_intermediate_size: 512
+    num_experts: 512
+    experts_per_tok: 10
+    vocab_size_cfg: 129024
+    max_position_embeddings: 262144
+    linear_num_key_heads: 32
+    linear_num_value_heads: 32
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    mtp_layers: 1
+    partial_rotary_factor: 0.25
+    rope_theta: 1000000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 36
+      full_attention: 12
+    model_type: alice_ai
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: false
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base/raw/main/config.json
   slug: aliceai-foundation-80b-a3b-base
   image: images/architectures/aliceai-foundation-80b-a3b-base.svg
 Step-5 Preview 600B:
@@ -1153,6 +2093,32 @@ Step-5 Preview 600B:
     indexer, so no cache or combined estimate is shown.
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 92
+    num_attention_heads: 64
+    head_dim: 192
+    intermediate_size: 13824
+    moe_intermediate_size: 1536
+    experts_per_tok: 8
+    vocab_size_cfg: 128896
+    max_position_embeddings: 1048576
+    sliding_window: 512
+    mtp_layers: 3
+    norm_type: RMSNorm
+    layer_type_counts:
+      sliding_attention: 72
+      full_attention: 23
+    rope_type: llama3
+    model_type: step3p5v
+    config_source: huggingface-config
+    num_experts: 352
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/SHSLab/Step-5-Preview-BF16/raw/main/config.json
   slug: step-5-preview-600b
   image: images/architectures/step-5-preview-600b.svg
 Tencent Hy4-preview 770B-A49B:
@@ -1184,6 +2150,40 @@ Tencent Hy4-preview 770B-A49B:
   cache_note: null
   weight_note: Counts the 770B backbone. The separately listed 10B optional MTP module is excluded.
   source: upstream-repo
+  internals:
+    hidden_size: 6144
+    num_layers: 78
+    num_attention_heads: 64
+    num_kv_heads: 8
+    head_dim: 64
+    intermediate_size: 18432
+    moe_intermediate_size: 2048
+    num_experts: 256
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 120832
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 2048
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 192
+    index_topk: 2048
+    index_n_heads: 32
+    hc_mult: 4
+    mtp_layers: 1
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      deepseek_sparse_attention: 78
+    rope_type: default
+    model_type: hy_v4
+    config_source: huggingface-config
+    gated_residual: true
+    residual_kind: mhc
+    qk_norm: false
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/tencent/Hy4-preview/raw/main/config.json
   slug: tencent-hy4-preview-770b-a49b
   image: images/architectures/tencent-hy4-preview-770b-a49b.svg
 Qwen3.8-Flash-Next 125B-A6B:
@@ -1217,6 +2217,40 @@ Qwen3.8-Flash-Next 125B-A6B:
   weight_note: Counts the 125B core plus 51B n-gram embeddings, all resident in memory. The separately listed 4B
     optional MTP module is excluded.
   source: upstream-repo
+  internals:
+    hidden_size: 2560
+    num_layers: 48
+    num_attention_heads: 24
+    num_kv_heads: 2
+    head_dim: 256
+    moe_intermediate_size: 640
+    num_experts: 512
+    experts_per_tok: 10
+    vocab_size_cfg: 248320
+    max_position_embeddings: 262144
+    index_topk: 2048
+    index_n_heads: 4
+    linear_num_key_heads: 16
+    linear_num_value_heads: 48
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    hc_mult: 4
+    mtp_layers: 1
+    partial_rotary_factor: 0.25
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 36
+      full_attention: 12
+    rope_type: default
+    model_type: qwen4_exp
+    config_source: huggingface-config
+    gated_residual: true
+    residual_kind: gr
+    qk_norm: true
+    rope_variant: YaRN RoPE
+    engram: false
+  config_url: https://huggingface.co/Qwen/Qwen3.8-Flash-Next/raw/main/config.json
   slug: qwen3-8-flash-next-125b-a6b
   image: images/architectures/qwen3-8-flash-next-125b-a6b.svg
 GLM-5.3-Flash:
@@ -1244,6 +2278,40 @@ GLM-5.3-Flash:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 45
+    num_attention_heads: 64
+    num_kv_heads: 64
+    head_dim: 0
+    intermediate_size: 12288
+    moe_intermediate_size: 2048
+    num_experts: 288
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 154880
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 1536
+    qk_rope_head_dim: 0
+    qk_nope_head_dim: 256
+    index_topk: 2048
+    index_n_heads: 32
+    hc_mult: 4
+    first_k_dense_replace: 3
+    mtp_layers: 1
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 34
+      deepseek_sparse_attention: 11
+    model_type: glm5_next
+    config_source: huggingface-config
+    gated_residual: true
+    residual_kind: mhc
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/zai-org/GLM-5.3-Flash/raw/main/config.json
   slug: glm-5-3-flash
   image: images/architectures/glm-5-3-flash.svg
 Ornith 1.5 35B-A3B:
@@ -1272,6 +2340,37 @@ Ornith 1.5 35B-A3B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2048
+    num_layers: 40
+    num_attention_heads: 16
+    num_kv_heads: 2
+    head_dim: 256
+    moe_intermediate_size: 512
+    num_experts: 256
+    experts_per_tok: 8
+    vocab_size_cfg: 248320
+    max_position_embeddings: 262144
+    linear_num_key_heads: 16
+    linear_num_value_heads: 32
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    mtp_layers: 1
+    partial_rotary_factor: 0.25
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 30
+      full_attention: 10
+    rope_type: default
+    model_type: qwen3_5_moe
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: YaRN RoPE
+    engram: false
+  config_url: https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B/raw/main/config.json
   slug: ornith-1-5-35b-a3b
   image: images/architectures/ornith-1-5-35b-a3b.svg
 Qwen3.8 27B:
@@ -1299,6 +2398,34 @@ Qwen3.8 27B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 5120
+    num_layers: 64
+    num_attention_heads: 24
+    num_kv_heads: 4
+    head_dim: 256
+    intermediate_size: 17408
+    vocab_size_cfg: 248320
+    max_position_embeddings: 262144
+    linear_num_key_heads: 16
+    linear_num_value_heads: 48
+    linear_key_head_dim: 128
+    linear_value_head_dim: 128
+    mtp_layers: 1
+    partial_rotary_factor: 0.25
+    rope_theta: 10000000
+    norm_type: RMSNorm
+    layer_type_counts:
+      linear_attention: 48
+      full_attention: 16
+    rope_type: default
+    model_type: qwen3_5
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/Qwen/Qwen3.8-27B/raw/main/config.json
   slug: qwen3-8-27b
   image: images/architectures/qwen3-8-27b.svg
 Nemotron 3.5 Lightning 30B-A3B:
@@ -1326,6 +2453,30 @@ Nemotron 3.5 Lightning 30B-A3B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2688
+    num_layers: 52
+    num_attention_heads: 32
+    num_kv_heads: 2
+    head_dim: 128
+    intermediate_size: 1856
+    moe_intermediate_size: 1856
+    num_experts: 128
+    experts_per_tok: 6
+    shared_experts: 1
+    vocab_size_cfg: 131072
+    max_position_embeddings: 1048576
+    mtp_layers: 1
+    partial_rotary_factor: 1.0
+    rope_theta: 10000
+    model_type: nemotron_h
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/raw/main/config.json
   slug: nemotron-3-5-lightning-30b-a3b
   image: images/architectures/nemotron-3-5-lightning-30b-a3b.svg
 Muse Glimmer 30B:
@@ -1354,6 +2505,29 @@ Muse Glimmer 30B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 6656
+    num_layers: 52
+    num_attention_heads: 32
+    num_kv_heads: 2
+    head_dim: 128
+    intermediate_size: 19968
+    vocab_size_cfg: 202048
+    max_position_embeddings: 131072
+    sliding_window: 2048
+    rope_theta: 500000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      sliding_attention: 39
+      full_attention: 13
+    rope_type: default
+    model_type: muse_glimmer
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/meta-models/Muse-Glimmer-30B/raw/main/config.json
   slug: muse-glimmer-30b
   image: images/architectures/muse-glimmer-30b.svg
 Ling 3.0 Flash:
@@ -1381,6 +2555,34 @@ Ling 3.0 Flash:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2560
+    num_layers: 42
+    num_attention_heads: 32
+    num_kv_heads: 32
+    head_dim: 128
+    intermediate_size: 6144
+    moe_intermediate_size: 768
+    num_experts: 512
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 157184
+    max_position_embeddings: 262144
+    kv_lora_rank: 512
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 128
+    first_k_dense_replace: 2
+    mtp_layers: 1
+    partial_rotary_factor: 0.5
+    rope_theta: 6000000
+    norm_type: RMSNorm
+    model_type: bailing_hybrid
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/inclusionAI/Ling-3.0-flash/raw/main/config.json
   slug: ling-3-0-flash
   image: images/architectures/ling-3-0-flash.svg
 Kimi K3:
@@ -1409,6 +2611,33 @@ Kimi K3:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 7168
+    num_layers: 93
+    num_attention_heads: 96
+    num_kv_heads: 96
+    head_dim: 128
+    intermediate_size: 33792
+    moe_intermediate_size: 3072
+    num_experts: 896
+    experts_per_tok: 16
+    shared_experts: 2
+    vocab_size_cfg: 163840
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 1536
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 128
+    first_k_dense_replace: 1
+    mtp_layers: 0
+    norm_type: RMSNorm
+    model_type: kimi_k3
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/moonshotai/Kimi-K3/raw/main/config.json
   slug: kimi-k3
   image: images/architectures/kimi-k3.svg
 Instella-MoE 16B-A3B:
@@ -1438,6 +2667,32 @@ Instella-MoE 16B-A3B:
   cache_note: compact MLA cache
   weight_note: null
   source: live-gallery-supplement
+  internals:
+    hidden_size: 2048
+    num_layers: 27
+    num_attention_heads: 16
+    num_kv_heads: 16
+    intermediate_size: 10944
+    moe_intermediate_size: 1408
+    num_experts: 64
+    experts_per_tok: 6
+    shared_experts: 2
+    vocab_size_cfg: 128896
+    max_position_embeddings: 65536
+    kv_lora_rank: 512
+    qk_rope_head_dim: 32
+    qk_nope_head_dim: 96
+    first_k_dense_replace: 1
+    mtp_layers: 1
+    rope_theta: 8000000
+    norm_type: RMSNorm
+    model_type: deepseek_v3
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/amd/Instella-MoE-16B-A3B-Base/raw/main/config.json
   slug: instella-moe-16b-a3b
   image: images/architectures/instella-moe-16b-a3b.svg
 Solar Open 2:
@@ -1466,6 +2721,30 @@ Solar Open 2:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 48
+    num_attention_heads: 64
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 10240
+    moe_intermediate_size: 1280
+    num_experts: 320
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 196608
+    max_position_embeddings: 1048576
+    first_k_dense_replace: 0
+    partial_rotary_factor: 1.0
+    rope_theta: 10000
+    norm_type: RMSNorm
+    model_type: solar_open2
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+  config_url: https://huggingface.co/upstage/Solar-Open2-250B/raw/main/config.json
   slug: solar-open-2
   image: images/architectures/solar-open-2.svg
 Nanbeige 4.2 3B:
@@ -1494,6 +2773,24 @@ Nanbeige 4.2 3B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 3072
+    num_layers: 22
+    num_attention_heads: 48
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 10752
+    vocab_size_cfg: 166144
+    max_position_embeddings: 262144
+    rope_theta: 70000000
+    norm_type: RMSNorm
+    model_type: nanbeige
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/Nanbeige/Nanbeige4.2-3B/raw/main/config.json
   slug: nanbeige-4-2-3b
   image: images/architectures/nanbeige-4-2-3b.svg
 Motif 3 Beta:
@@ -1522,6 +2819,35 @@ Motif 3 Beta:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 4096
+    num_layers: 53
+    num_attention_heads: 80
+    num_kv_heads: 16
+    head_dim: 192
+    intermediate_size: 12288
+    moe_intermediate_size: 1280
+    num_experts: 384
+    shared_experts: 1
+    vocab_size_cfg: 220160
+    max_position_embeddings: 262144
+    sliding_window: 128
+    kv_lora_rank: 512
+    q_lora_rank: 1024
+    qk_rope_head_dim: 64
+    mtp_layers: 1
+    rope_theta: 10000.0
+    norm_type: RMSNorm
+    rope_type: yarn
+    model_type: Motif
+    config_source: huggingface-config
+    gated_residual: true
+    residual_kind: mhc
+    hc_mult: 4
+    qk_norm: false
+    rope_variant: YaRN RoPE
+    engram: false
+  config_url: https://huggingface.co/Motif-Technologies/Motif-3-Beta/raw/main/config.json
   slug: motif-3-beta
   image: images/architectures/motif-3-beta.svg
 Laguna S 2.1:
@@ -1550,6 +2876,33 @@ Laguna S 2.1:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 3072
+    num_layers: 48
+    num_attention_heads: 48
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 12288
+    moe_intermediate_size: 1024
+    num_experts: 256
+    experts_per_tok: 10
+    vocab_size_cfg: 100352
+    max_position_embeddings: 1048576
+    sliding_window: 512
+    partial_rotary_factor: 0.5
+    rope_theta: 500000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      full_attention: 12
+      sliding_attention: 36
+    model_type: laguna
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/poolside/Laguna-S-2.1/raw/main/config.json
   slug: laguna-s-2-1
   image: images/architectures/laguna-s-2-1.svg
 Antares 1B:
@@ -1578,6 +2931,13 @@ Antares 1B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    gated_residual: false
+    qk_norm: false
+    rope_variant: RoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/fdtn-ai/antares-1b/raw/main/config.json
   slug: antares-1b
   image: images/architectures/antares-1b.svg
 BTL-3 27B:
@@ -1611,6 +2971,14 @@ BTL-3 27B:
   weight_note: Counts the 27B base only. The separately listed 934 MB LoRA adapter is excluded; its runtime size
     depends on precision and whether it is merged.
   source: upstream-repo
+  internals:
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: RoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/badtheorylabs/BTL-3/raw/main/adapter_config.json
   slug: btl-3-27b
   image: images/architectures/btl-3-27b.svg
 Inkling:
@@ -1639,6 +3007,27 @@ Inkling:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 6144
+    num_layers: 66
+    num_attention_heads: 64
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 3072
+    num_experts: 256
+    experts_per_tok: 6
+    shared_experts: 2
+    vocab_size_cfg: 201024
+    sliding_window: 512
+    mtp_layers: 8
+    norm_type: RMSNorm
+    model_type: inkling_mm_model
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: true
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/thinkingmachines/Inkling/raw/main/config.json
   slug: inkling
   image: images/architectures/inkling.svg
 Soofi S 30B-A3B:
@@ -1667,6 +3056,13 @@ Soofi S 30B-A3B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/Soofi-Project/Soofi-S-Base/raw/main/config.json
   slug: soofi-s-30b-a3b
   image: images/architectures/soofi-s-30b-a3b.svg
 Laguna XS 2.1:
@@ -1695,6 +3091,33 @@ Laguna XS 2.1:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2048
+    num_layers: 40
+    num_attention_heads: 48
+    num_kv_heads: 8
+    head_dim: 128
+    intermediate_size: 8192
+    moe_intermediate_size: 512
+    num_experts: 256
+    experts_per_tok: 8
+    vocab_size_cfg: 100352
+    max_position_embeddings: 262144
+    sliding_window: 512
+    partial_rotary_factor: 0.5
+    rope_theta: 500000.0
+    norm_type: RMSNorm
+    layer_type_counts:
+      full_attention: 10
+      sliding_attention: 30
+    model_type: laguna
+    config_source: huggingface-config
+    shared_experts: 1
+    gated_residual: false
+    qk_norm: true
+    rope_variant: Partial RoPE
+    engram: false
+  config_url: https://huggingface.co/poolside/Laguna-XS-2.1/raw/main/config.json
   slug: laguna-xs-2-1
   image: images/architectures/laguna-xs-2-1.svg
 GLM-5.2:
@@ -1723,6 +3146,37 @@ GLM-5.2:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 6144
+    num_layers: 78
+    num_attention_heads: 64
+    num_kv_heads: 64
+    head_dim: 192
+    intermediate_size: 12288
+    moe_intermediate_size: 2048
+    num_experts: 256
+    experts_per_tok: 8
+    shared_experts: 1
+    vocab_size_cfg: 154880
+    max_position_embeddings: 1048576
+    kv_lora_rank: 512
+    q_lora_rank: 2048
+    qk_rope_head_dim: 64
+    qk_nope_head_dim: 192
+    index_topk: 2048
+    index_n_heads: 32
+    first_k_dense_replace: 3
+    mtp_layers: 1
+    rope_theta: 8000000
+    norm_type: RMSNorm
+    rope_type: default
+    model_type: glm_moe_dsa
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/zai-org/GLM-5.2/raw/main/config.json
   slug: glm-5-2
   image: images/architectures/glm-5-2.svg
 VibeThinker-3B:
@@ -1751,5 +3205,23 @@ VibeThinker-3B:
   cache_note: null
   weight_note: null
   source: upstream-repo
+  internals:
+    hidden_size: 2048
+    num_layers: 36
+    num_attention_heads: 16
+    num_kv_heads: 2
+    intermediate_size: 11008
+    vocab_size_cfg: 151936
+    max_position_embeddings: 131072
+    sliding_window: 32768
+    rope_theta: 1000000.0
+    norm_type: RMSNorm
+    model_type: qwen2
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: RoPE
+    engram: false
+  config_url: https://huggingface.co/WeiboAI/VibeThinker-3B/raw/main/config.json
   slug: vibethinker-3b
   image: images/architectures/vibethinker-3b.svg

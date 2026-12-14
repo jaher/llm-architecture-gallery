@@ -1,58 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1280" font-family="Helvetica, Arial, sans-serif">
-<rect width="1600" height="1280" fill="white"/>
-<text x="640" y="78" text-anchor="middle" font-size="64" font-weight="bold" fill="#1e90e8">Ling 3.0 Flash</text>
-<rect x="310" y="152" width="660" height="938" rx="46" fill="#d9d9d9" stroke="black" stroke-width="2.5"/>
-<rect x="380" y="302" width="520" height="658" rx="40" fill="#6ea3cf"/>
-<line x1="640" y1="182" x2="640" y2="126" stroke="black" stroke-width="3"/><path d="M 631 140 L 640 122 L 649 140" fill="none" stroke="black" stroke-width="3"/>
-<rect x="470" y="186" width="340" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="217" text-anchor="middle" font-size="24" fill="black">Linear output layer</text>
-<line x1="640" y1="234" x2="640" y2="260" stroke="black" stroke-width="3"/>
-<rect x="490" y="260" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="291" text-anchor="middle" font-size="24" fill="black">Final norm</text>
-<rect x="490" y="342" width="300" height="48" rx="14" fill="#e8e8e8" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="373" text-anchor="middle" font-size="24" fill="black" font-weight="bold">MoE</text>
-<rect x="510" y="420" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="451" text-anchor="middle" font-size="24" fill="black">Norm</text>
-<rect x="430" y="502" width="420" height="116" rx="18" fill="#4d4d4d" stroke="black" stroke-width="2.5"/>
-<text x="640" y="546" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">5:1 Kimi Delta Attention and</text>
-<text x="640" y="576" text-anchor="middle" font-size="23" font-weight="bold" fill="#f2a49b">gated MLA</text>
-<rect x="510" y="652" width="260" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="683" text-anchor="middle" font-size="24" fill="black">Norm</text>
-<path d="M 770 366 H 854 V 676 H 770" fill="none" stroke="black" stroke-width="2.5"/>
-<circle cx="854" cy="366" r="6" fill="black"/><circle cx="854" cy="676" r="6" fill="black"/>
-<text x="322" y="1030" font-size="34" font-weight="bold" fill="#1e90e8">43 ×</text>
-<rect x="450" y="1008" width="380" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="1039" text-anchor="middle" font-size="24" fill="black">Token embedding layer</text>
-<rect x="490" y="1100" width="300" height="48" rx="14" fill="white" stroke="black" stroke-width="2.5"/>
-<text x="640.0" y="1131" text-anchor="middle" font-size="24" fill="black">Tokenized text</text>
-<line x1="640" y1="1100" x2="640" y2="1056" stroke="black" stroke-width="3"/>
-<text x="640" y="1262" text-anchor="middle" font-size="22">Sample input text</text>
-<line x1="308" y1="204" x2="470" y2="210" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="212" font-size="27" font-weight="bold" fill="black">Vocabulary size of</text>
-<text x="24" y="246" font-size="27" font-weight="bold"><tspan fill="#1e90e8">157,184 (~157k)</tspan><tspan fill="black"></tspan></text>
-<line x1="374" y1="394" x2="490" y2="366" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="402" font-size="27" font-weight="bold"><tspan fill="#1e90e8">124B</tspan><tspan fill="black"> total, 5.1B active</tspan></text>
-<text x="24" y="436" font-size="27" font-weight="bold"><tspan fill="#1e90e8">(4.1%</tspan><tspan fill="black"> active)</tspan></text>
-<line x1="278" y1="512" x2="430" y2="560" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="520" font-size="27" font-weight="bold" fill="black">KV cache / token</text>
-<text x="24" y="554" font-size="27" font-weight="bold"><tspan fill="#1e90e8">7.9 KiB</tspan><tspan fill="black"> (bf16)</tspan></text>
-<line x1="248" y1="910" x2="310" y2="888" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="918" font-size="27" font-weight="bold" fill="black">Context length</text>
-<text x="24" y="952" font-size="27" font-weight="bold"><tspan fill="#1e90e8">256k</tspan><tspan fill="black"> native</tspan></text>
-<line x1="203" y1="1152" x2="490" y2="1124" stroke="black" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<text x="24" y="1160" font-size="27" font-weight="bold" fill="black">InclusionAI</text>
-<text x="24" y="1194" font-size="27" font-weight="bold"><tspan fill="#1e90e8">2026-08-04</tspan><tspan fill="black"></tspan></text>
-<rect x="1010" y="152" width="540" height="938" rx="42" fill="white" stroke="black" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
-<line x1="850" y1="560" x2="1016" y2="242" stroke="black" stroke-width="3.5" stroke-dasharray="2 8" stroke-linecap="round"/>
-<text x="1280.0" y="218" text-anchor="middle" font-size="32" font-weight="bold">Layer mix</text>
-<text x="1046" y="270" font-size="25">35 Kimi Delta Attention + 7 gated</text>
-<text x="1046" y="306" font-size="25">MLA + 1 MTP layer</text>
-<text x="1280.0" y="368" text-anchor="middle" font-size="32" font-weight="bold">Decoder</text>
-<text x="1046" y="420" font-size="25">Sparse hybrid</text>
-<text x="1280.0" y="482" text-anchor="middle" font-size="32" font-weight="bold">Highlight</text>
-<text x="1046" y="534" font-size="24">Uses fine-grained diagonal KDA</text>
-<text x="1046" y="568" font-size="24">gating, top-8 routing over 512</text>
-<text x="1046" y="602" font-size="24">experts plus one shared expert, and</text>
-<text x="1046" y="636" font-size="24">one MTP layer.</text>
-<text x="1280.0" y="1056" text-anchor="middle" font-size="20" fill="#888">generated diagram · data: LLM Architecture Gallery</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1650" font-family="Helvetica, Arial, sans-serif">
+<rect width="2000" height="1650" fill="white"/>
+<text x="760" y="82" text-anchor="middle" font-size="66" font-weight="bold" fill="#1e90e8">Ling 3.0 Flash</text>
+<rect x="430" y="182" width="660" height="1263" rx="48" fill="#d9d9d9" stroke="black" stroke-width="2.5"/>
+<rect x="585" y="220" width="350" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="256" text-anchor="middle" font-size="25" fill="black">Linear output layer</text>
+<line x1="760" y1="220" x2="760" y2="168" stroke="black" stroke-width="3"/><path d="M 760 168 L 766.1 181.7 L 753.9 181.7 Z" fill="black"/>
+<rect x="605" y="326" width="310" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="362" text-anchor="middle" font-size="25" fill="black">Final RMSNorm</text>
+<line x1="760" y1="326" x2="760" y2="278" stroke="black" stroke-width="3"/><path d="M 760 278 L 766.1 291.7 L 753.9 291.7 Z" fill="black"/>
+<rect x="500" y="422" width="520" height="893" rx="42" fill="#6ea3cf"/>
+<rect x="625" y="1213" width="270" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="1249" text-anchor="middle" font-size="25" fill="black">RMSNorm</text>
+<rect x="545" y="933" width="430" height="214" rx="18" fill="#4d4d4d" stroke="black" stroke-width="2.5"/>
+<text x="760" y="975" text-anchor="middle" font-size="25" font-weight="bold" fill="#f2a49b">Kimi Delta Attention</text>
+<text x="760" y="1009" text-anchor="middle" font-size="25" font-weight="bold" fill="white">or</text>
+<text x="760" y="1043" text-anchor="middle" font-size="25" font-weight="bold" fill="#f2a49b">Multi-head latent</text>
+<text x="760" y="1077" text-anchor="middle" font-size="25" font-weight="bold" fill="#f2a49b">attention</text>
+<text x="760" y="1111" text-anchor="middle" font-size="25" font-weight="bold" fill="white">in 5:1 ratio</text>
+<circle cx="760" cy="845" r="21" fill="white" stroke="black" stroke-width="2.5"/><text x="760" y="855" text-anchor="middle" font-size="30">+</text>
+<rect x="625" y="703" width="270" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="739" text-anchor="middle" font-size="25" fill="black">RMSNorm</text>
+<rect x="605" y="577" width="310" height="54" rx="15" fill="#e3e3e3" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="613" text-anchor="middle" font-size="26" fill="black" font-weight="bold">MoE</text>
+<circle cx="760" cy="489" r="21" fill="white" stroke="black" stroke-width="2.5"/><text x="760" y="499" text-anchor="middle" font-size="30">+</text>
+<line x1="760" y1="1213" x2="760" y2="1151" stroke="black" stroke-width="3"/><path d="M 760 1151 L 766.1 1164.7 L 753.9 1164.7 Z" fill="black"/>
+<line x1="760" y1="933" x2="760" y2="871" stroke="black" stroke-width="3"/><path d="M 760 871 L 766.1 884.7 L 753.9 884.7 Z" fill="black"/>
+<line x1="760" y1="823" x2="760" y2="761" stroke="black" stroke-width="3"/><path d="M 760 761 L 766.1 774.7 L 753.9 774.7 Z" fill="black"/>
+<line x1="760" y1="703" x2="760" y2="641" stroke="black" stroke-width="3"/><path d="M 760 641 L 766.1 654.7 L 753.9 654.7 Z" fill="black"/>
+<line x1="760" y1="577" x2="760" y2="515" stroke="black" stroke-width="3"/><path d="M 760 515 L 766.1 528.7 L 753.9 528.7 Z" fill="black"/>
+<line x1="760" y1="428" x2="760" y2="384" stroke="black" stroke-width="3"/><path d="M 760 384 L 766.1 397.7 L 753.9 397.7 Z" fill="black"/>
+<line x1="976" y1="1297" x2="976" y2="489" stroke="black" stroke-width="2.5"/>
+<line x1="760" y1="1297" x2="976" y2="1297" stroke="black" stroke-width="2.5"/><circle cx="760" cy="1297" r="7" fill="black"/>
+<line x1="976" y1="845" x2="785" y2="845" stroke="black" stroke-width="2.5"/><path d="M 785 845 L 798.7 838.9 L 798.7 851.1 Z" fill="black"/>
+<circle cx="976" cy="845" r="6" fill="black"/>
+<line x1="976" y1="489" x2="785" y2="489" stroke="black" stroke-width="2.5"/><path d="M 785 489 L 798.7 482.9 L 798.7 495.1 Z" fill="black"/>
+<circle cx="976" cy="489" r="6" fill="black"/>
+<text x="438" y="1297" font-size="36" font-weight="bold" fill="#1e90e8">42 ×</text>
+<rect x="565" y="1353" width="390" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="1389" text-anchor="middle" font-size="25" fill="black">Token embedding layer</text>
+<line x1="760" y1="1353" x2="760" y2="1319" stroke="black" stroke-width="3"/><path d="M 760 1319 L 766.1 1332.7 L 753.9 1332.7 Z" fill="black"/>
+<rect x="605" y="1487" width="310" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="760.0" y="1523" text-anchor="middle" font-size="25" fill="black">Tokenized text</text>
+<line x1="760" y1="1487" x2="760" y2="1411" stroke="black" stroke-width="3"/><path d="M 760 1411 L 766.1 1424.7 L 753.9 1424.7 Z" fill="black"/>
+<line x1="760" y1="1603" x2="760" y2="1545" stroke="black" stroke-width="3"/><path d="M 760 1545 L 766.1 1558.7 L 753.9 1558.7 Z" fill="black"/>
+<text x="760" y="1643" text-anchor="middle" font-size="23">Sample input text</text>
+<line x1="301.0" y1="237" x2="585" y2="247" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="246" font-size="28" font-weight="bold"><tspan fill="black">Vocabulary size of</tspan></text>
+<text x="24" y="281" font-size="28" font-weight="bold"><tspan fill="#1e90e8">157k</tspan></text>
+<line x1="286.5" y1="586" x2="605" y2="607" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="595" font-size="28" font-weight="bold"><tspan fill="#1e90e8">512</tspan><tspan fill="black"> experts:</tspan></text>
+<text x="24" y="630" font-size="28" font-weight="bold"><tspan fill="#1e90e8">8</tspan><tspan fill="black"> routed</tspan></text>
+<text x="24" y="665" font-size="28" font-weight="bold"><tspan fill="black">+ </tspan><tspan fill="#1e90e8">1</tspan><tspan fill="black"> shared active</tspan></text>
+<line x1="199.5" y1="881" x2="545" y2="1000" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="890" font-size="28" font-weight="bold"><tspan fill="#1e90e8">32</tspan><tspan fill="black"> Q heads</tspan></text>
+<text x="24" y="925" font-size="28" font-weight="bold"><tspan fill="#1e90e8">32</tspan><tspan fill="black"> KV heads</tspan></text>
+<line x1="243.0" y1="1246" x2="430" y2="1230" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="1255" font-size="28" font-weight="bold"><tspan fill="black">Context length</tspan></text>
+<text x="24" y="1290" font-size="28" font-weight="bold"><tspan fill="#1e90e8">256k</tspan><tspan fill="black"> native</tspan></text>
+<line x1="301.0" y1="1563" x2="565" y2="1380" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+<text x="24" y="1572" font-size="28" font-weight="bold"><tspan fill="black">Embedding</tspan></text>
+<text x="24" y="1607" font-size="28" font-weight="bold"><tspan fill="black">dimension of </tspan><tspan fill="#1e90e8">2,560</tspan></text>
+<rect x="268" y="964" width="205" height="66" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="370.5" y="994" text-anchor="middle" font-size="23" fill="black">Partial RoPE</text>
+<text x="370.5" y="1020" text-anchor="middle" font-size="19" fill="black">50% of head dim</text>
+<line x1="473" y1="997" x2="541" y2="1022" stroke="black" stroke-width="3"/><path d="M 541 1022 L 526.0 1023.0 L 530.3 1011.5 Z" fill="black"/>
+<rect x="1160" y="182" width="810" height="905" rx="44" fill="white" stroke="black" stroke-width="4" stroke-dasharray="0.1 11" stroke-linecap="round"/>
+<line x1="975" y1="1040" x2="1164" y2="292" stroke="black" stroke-width="3.5" stroke-dasharray="0.1 10" stroke-linecap="round"/>
+<text x="1565.0" y="252" text-anchor="middle" font-size="34" font-weight="bold">Multi-head latent attention</text>
+<rect x="1265" y="310" width="600" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="1565.0" y="346" text-anchor="middle" font-size="25" fill="black">hidden state h  (2,560)</text>
+<line x1="1565" y1="364" x2="1565" y2="410" stroke="black" stroke-width="3"/><path d="M 1565 410 L 1558.9 396.3 L 1571.1 396.3 Z" fill="black"/>
+<rect x="1265" y="410" width="600" height="54" rx="15" fill="#e3e3e3" stroke="black" stroke-width="2.5"/>
+<text x="1565.0" y="446" text-anchor="middle" font-size="25" fill="black">down-projection  W^DKV</text>
+<line x1="1565" y1="464" x2="1565" y2="510" stroke="black" stroke-width="3"/><path d="M 1565 510 L 1558.9 496.3 L 1571.1 496.3 Z" fill="black"/>
+<rect x="1265" y="510" width="600" height="54" rx="15" fill="#cfe3f5" stroke="black" stroke-width="2.5"/>
+<text x="1565.0" y="546" text-anchor="middle" font-size="25" fill="black">latent  c_KV  (rank 512)  ← cached</text>
+<line x1="1565" y1="564" x2="1565" y2="610" stroke="black" stroke-width="3"/><path d="M 1565 610 L 1558.9 596.3 L 1571.1 596.3 Z" fill="black"/>
+<rect x="1265" y="610" width="600" height="54" rx="15" fill="#e3e3e3" stroke="black" stroke-width="2.5"/>
+<text x="1565.0" y="646" text-anchor="middle" font-size="25" fill="black">up-projection  W^UK / W^UV</text>
+<line x1="1565" y1="664" x2="1565" y2="710" stroke="black" stroke-width="3"/><path d="M 1565 710 L 1558.9 696.3 L 1571.1 696.3 Z" fill="black"/>
+<rect x="1265" y="710" width="600" height="54" rx="15" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="1565.0" y="746" text-anchor="middle" font-size="25" fill="black">keys K  ·  values V  (all heads)</text>
+<text x="1565.0" y="836" text-anchor="middle" font-size="23">Keys and values are compressed into a low-rank latent</text>
+<text x="1565.0" y="868" text-anchor="middle" font-size="23">vector; the KV cache stores the latent, not per-head K/V.</text>
+<text x="1196" y="930" font-size="27" font-weight="bold">Layer mix</text>
+<text x="1196" y="968" font-size="23">35 Kimi Delta Attention + 7 gated MLA + 1 MTP layer</text>
+<text x="1196" y="1018" font-size="27" font-weight="bold">Highlight</text>
+<text x="1976" y="1636" text-anchor="end" font-size="18" fill="#999">generated diagram · data: LLM Architecture Gallery</text>
+<rect x="1160" y="1121" width="810" height="503" rx="44" fill="white" stroke="black" stroke-width="4" stroke-dasharray="0.1 11" stroke-linecap="round"/>
+<text x="1565.0" y="1177" text-anchor="middle" font-size="32" font-weight="bold">MoE layer</text>
+<circle cx="1565" cy="1261" r="30" fill="white" stroke="black" stroke-width="3"/><text x="1565" y="1273" text-anchor="middle" font-size="38">+</text>
+<line x1="1565" y1="1231" x2="1565" y2="1195" stroke="black" stroke-width="3"/><path d="M 1565 1195 L 1571.1 1208.7 L 1558.9 1208.7 Z" fill="black"/>
+<rect x="1158" y="1321" width="225" height="54" rx="15" fill="#e3e3e3" stroke="black" stroke-width="2.5"/>
+<text x="1270.5" y="1357" text-anchor="middle" font-size="22" fill="black">Feed forward</text>
+<rect x="1236.5" y="1379" width="68" height="40" rx="8" fill="black"/><text x="1270.5" y="1407" text-anchor="middle" font-size="22" font-weight="bold" fill="white">1</text>
+<line x1="1270" y1="1321" x2="1565" y2="1295" stroke="black" stroke-width="3"/><path d="M 1565 1295 L 1551.9 1302.3 L 1550.8 1290.1 Z" fill="black"/>
+<rect x="1453" y="1321" width="225" height="54" rx="15" fill="#e3e3e3" stroke="black" stroke-width="2.5"/>
+<text x="1565.5" y="1357" text-anchor="middle" font-size="22" fill="black">Feed forward</text>
+<rect x="1531.5" y="1379" width="68" height="40" rx="8" fill="#1e90e8"/><text x="1565.5" y="1407" text-anchor="middle" font-size="22" font-weight="bold" fill="white">512</text>
+<line x1="1565" y1="1321" x2="1565" y2="1295" stroke="black" stroke-width="3"/><path d="M 1565 1295 L 1571.1 1308.7 L 1558.9 1308.7 Z" fill="black"/>
+<rect x="1748" y="1321" width="225" height="54" rx="15" fill="#e3e3e3" stroke="black" stroke-width="2.5"/>
+<text x="1860.5" y="1357" text-anchor="middle" font-size="22" fill="black">1 shared expert</text>
+<line x1="1860" y1="1321" x2="1565" y2="1295" stroke="black" stroke-width="3"/><path d="M 1565 1295 L 1579.2 1290.1 L 1578.1 1302.3 Z" fill="black"/>
+<text x="1417" y="1359" text-anchor="middle" font-size="30" font-weight="bold">···</text>
+<rect x="1455" y="1453" width="220" height="56" rx="15" fill="white" stroke="#1e90e8" stroke-width="4"/><text x="1565" y="1490" text-anchor="middle" font-size="26" fill="#1e90e8">Router</text>
+<line x1="1565" y1="1453" x2="1270" y2="1379" stroke="black" stroke-width="3"/><path d="M 1270 1379 L 1284.8 1376.4 L 1281.8 1388.3 Z" fill="black"/>
+<line x1="1565" y1="1453" x2="1565" y2="1379" stroke="black" stroke-width="3"/><path d="M 1565 1379 L 1571.1 1392.7 L 1558.9 1392.7 Z" fill="black"/>
+<line x1="1565" y1="1453" x2="1860" y2="1379" stroke="black" stroke-width="3"/><path d="M 1860 1379 L 1848.2 1388.3 L 1845.2 1376.4 Z" fill="black"/>
+<line x1="1565" y1="1573" x2="1565" y2="1513" stroke="black" stroke-width="3"/><path d="M 1565 1513 L 1571.1 1526.7 L 1558.9 1526.7 Z" fill="black"/>
+<text x="1565.0" y="1605" text-anchor="middle" font-size="24" font-weight="bold">top-8 of 512 routed experts per token + 1 shared</text>
 </svg>
