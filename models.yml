@@ -1,4 +1,4 @@
-# Models released within the last 6 months, synced 2026-12-14 from the live LLM Architecture Gallery.
+# Models released within the last 6 months, synced 2026-12-16 from the live LLM Architecture Gallery.
 # Upstream: rasbt/LLM-architecture-gallery (quarterly snapshot).
 DeepSeek-V4.1-Flash-1214:
   company: DeepSeek
@@ -3179,49 +3179,3 @@ GLM-5.2:
   config_url: https://huggingface.co/zai-org/GLM-5.2/raw/main/config.json
   slug: glm-5-2
   image: images/architectures/glm-5-2.svg
-VibeThinker-3B:
-  company: Weibo
-  date: '2026-06-15'
-  summary: Qwen2.5-Coder-based dense reasoner whose gains mainly come from verifier-driven post-training rather
-    than a new block design.
-  scale: 3B parameters
-  context_tokens: 131072
-  vocab_size: 151,936 (~152k)
-  license_name: MIT License
-  decoder_type: Dense
-  attention: 8:1 GQA with RoPE
-  layer_mix: 36 GQA
-  kv_cache_per_token_bf16: 36 KiB
-  highlight: Standard Qwen2.5-Coder-style dense stack strengthened by curriculum SFT, MGPO RL, Long2Short RL, offline
-    self-distillation, and Instruct RL.
-  aa_intelligence_index_v5: null
-  aa_intelligence_index_v4: null
-  fact_sheet: https://sebastianraschka.com/llm-architecture-gallery/models/vibethinker-3b/
-  upstream_image: https://sebastianraschka.com/llm-architecture-gallery/images/architectures/vibethinker-3b.webp
-  ngram_params: 0
-  params: 3000000000
-  kv_bytes_bf16: 36864.0
-  cache_supported: true
-  cache_note: null
-  weight_note: null
-  source: upstream-repo
-  internals:
-    hidden_size: 2048
-    num_layers: 36
-    num_attention_heads: 16
-    num_kv_heads: 2
-    intermediate_size: 11008
-    vocab_size_cfg: 151936
-    max_position_embeddings: 131072
-    sliding_window: 32768
-    rope_theta: 1000000.0
-    norm_type: RMSNorm
-    model_type: qwen2
-    config_source: huggingface-config
-    gated_residual: false
-    qk_norm: false
-    rope_variant: RoPE
-    engram: false
-  config_url: https://huggingface.co/WeiboAI/VibeThinker-3B/raw/main/config.json
-  slug: vibethinker-3b
-  image: images/architectures/vibethinker-3b.svg
