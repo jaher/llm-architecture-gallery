@@ -1,4 +1,4 @@
-# Models released within the last 6 months, synced 2026-12-16 from the live LLM Architecture Gallery.
+# Models released within the last 6 months, synced 2026-12-18 from the live LLM Architecture Gallery.
 # Upstream: rasbt/LLM-architecture-gallery (quarterly snapshot).
 DeepSeek-V4.1-Flash-1214:
   company: DeepSeek
@@ -3120,62 +3120,3 @@ Laguna XS 2.1:
   config_url: https://huggingface.co/poolside/Laguna-XS-2.1/raw/main/config.json
   slug: laguna-xs-2-1
   image: images/architectures/laguna-xs-2-1.svg
-GLM-5.2:
-  company: Z.ai
-  date: '2026-06-17'
-  summary: Long-context GLM refresh that keeps the 744B sparse MoE backbone and adds IndexShare for 1M-token DSA
-    inference.
-  scale: 744B total, 40B active (5.4% active)
-  context_tokens: 1048576
-  vocab_size: null
-  license_name: MIT License
-  decoder_type: Sparse MoE
-  attention: MLA with DeepSeek Sparse Attention and IndexShare
-  layer_mix: 78 MLA/DSA
-  kv_cache_per_token_bf16: 87.8 KiB
-  highlight: Reuses each full DSA indexer result across the next three layers, making 1M-token sparse attention
-    cheaper.
-  aa_intelligence_index_v5: null
-  aa_intelligence_index_v4: 33.7
-  fact_sheet: https://sebastianraschka.com/llm-architecture-gallery/models/glm-5-2/
-  upstream_image: https://sebastianraschka.com/llm-architecture-gallery/images/architectures/glm-5.2.webp
-  ngram_params: 0
-  params: 744000000000
-  kv_bytes_bf16: 89907.2
-  cache_supported: true
-  cache_note: null
-  weight_note: null
-  source: upstream-repo
-  internals:
-    hidden_size: 6144
-    num_layers: 78
-    num_attention_heads: 64
-    num_kv_heads: 64
-    head_dim: 192
-    intermediate_size: 12288
-    moe_intermediate_size: 2048
-    num_experts: 256
-    experts_per_tok: 8
-    shared_experts: 1
-    vocab_size_cfg: 154880
-    max_position_embeddings: 1048576
-    kv_lora_rank: 512
-    q_lora_rank: 2048
-    qk_rope_head_dim: 64
-    qk_nope_head_dim: 192
-    index_topk: 2048
-    index_n_heads: 32
-    first_k_dense_replace: 3
-    mtp_layers: 1
-    rope_theta: 8000000
-    norm_type: RMSNorm
-    rope_type: default
-    model_type: glm_moe_dsa
-    config_source: huggingface-config
-    gated_residual: false
-    qk_norm: false
-    rope_variant: RoPE
-    engram: false
-  config_url: https://huggingface.co/zai-org/GLM-5.2/raw/main/config.json
-  slug: glm-5-2
-  image: images/architectures/glm-5-2.svg
