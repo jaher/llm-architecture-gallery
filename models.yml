@@ -1,5 +1,107 @@
-# Models released within the last 6 months, synced 2026-12-18 from the live LLM Architecture Gallery.
+# Models released within the last 6 months, synced 2026-12-19 from the live LLM Architecture Gallery.
 # Upstream: rasbt/LLM-architecture-gallery (quarterly snapshot).
+Mistral 5 Nano Preview 95B-A7B:
+  company: Mistral AI
+  date: '2026-12-17'
+  summary: Mistral 5 Nano is a vision-language model. Its text decoder combines 32 Gated DeltaProduct layers with
+    8 sparse multi-query attention layers.
+  scale: 95.2B total, 6.7B active (7.0% active)
+  context_tokens: 1048576
+  vocab_size: 262,144
+  license_name: Mistral 5 Ecosystem Open-Weight License
+  decoder_type: Hybrid MoE
+  attention: Gated DeltaProduct and sparse multi-query attention (MQA). A DeepSeek Sparse Attention indexer selects
+    up to 2,048 positions per token for all 16 query heads.
+  layer_mix: 40 blocks (32 Gated DeltaProduct + 8 sparse MQA). 28 use shortcut latent MoE, 4 use a dense FFN, and
+    8 skip the FFN.
+  kv_cache_per_token_bf16: 10 KiB
+  highlight: The router selects 10 of 512 experts before the attention layer runs. These experts can run in parallel
+    with attention. The shared expert uses the attention output.
+  aa_intelligence_index_v5: 33.3
+  aa_intelligence_index_v4: null
+  fact_sheet: https://sebastianraschka.com/llm-architecture-gallery/models/mistral-5-nano-preview-95b-a7b/
+  upstream_image: https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-nano-preview-95b-a7b.webp
+  ngram_params: 0
+  params: 95200000000
+  kv_bytes_bf16: 10240.0
+  cache_supported: true
+  cache_note: includes indexer keys
+  weight_note: null
+  source: live-gallery-supplement
+  internals:
+    hidden_size: 12288
+    num_layers: 72
+    num_attention_heads: 16
+    num_kv_heads: 1
+    head_dim: 256
+    intermediate_size: 6144
+    num_experts: 512
+    experts_per_tok: 10
+    shared_experts: 1
+    vocab_size_cfg: 262144
+    max_position_embeddings: 1048576
+    first_k_dense_replace: 0
+    rope_theta: 10000.0
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/raw/main/params.json
+  slug: mistral-5-nano-preview-95b-a7b
+  image: images/architectures/mistral-5-nano-preview-95b-a7b.svg
+Mistral 5 Flash Preview 422B-A24B:
+  company: Mistral AI
+  date: '2026-12-17'
+  summary: Mistral 5 Flash is a vision-language model. Its text decoder combines 40 Gated DeltaProduct layers with
+    12 sparse multi-query attention layers.
+  scale: 422.1B total, 24.1B active (5.7% active)
+  context_tokens: 1048576
+  vocab_size: 262,144
+  license_name: Mistral 5 Ecosystem Open-Weight License
+  decoder_type: Hybrid MoE
+  attention: Gated DeltaProduct and sparse multi-query attention (MQA). A DeepSeek Sparse Attention indexer selects
+    up to 2,048 positions per token for all 32 query heads.
+  layer_mix: 52 blocks (40 Gated DeltaProduct + 12 sparse MQA). 36 use shortcut latent MoE, 4 use a dense FFN, and
+    12 skip the FFN.
+  kv_cache_per_token_bf16: 15 KiB
+  highlight: The router selects 10 of 512 experts before the attention layer runs. These experts can run in parallel
+    with attention. The shared expert uses the attention output.
+  aa_intelligence_index_v5: 36.7
+  aa_intelligence_index_v4: null
+  fact_sheet: https://sebastianraschka.com/llm-architecture-gallery/models/mistral-5-flash-preview-422b-a24b/
+  upstream_image: https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp
+  ngram_params: 0
+  params: 422100000000
+  kv_bytes_bf16: 15360.0
+  cache_supported: true
+  cache_note: includes indexer keys
+  weight_note: null
+  source: live-gallery-supplement
+  internals:
+    hidden_size: 22528
+    num_layers: 92
+    num_attention_heads: 16
+    num_kv_heads: 1
+    head_dim: 256
+    intermediate_size: 6144
+    num_experts: 512
+    experts_per_tok: 10
+    shared_experts: 1
+    vocab_size_cfg: 262144
+    max_position_embeddings: 1048576
+    first_k_dense_replace: 0
+    rope_theta: 10000.0
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/params.json
+  slug: mistral-5-flash-preview-422b-a24b
+  image: images/architectures/mistral-5-flash-preview-422b-a24b.svg
 DeepSeek-V4.1-Flash-1214:
   company: DeepSeek
   date: '2026-12-14'
