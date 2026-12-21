@@ -1,5 +1,56 @@
-# Models released within the last 6 months, synced 2026-12-20 from the live LLM Architecture Gallery.
+# Models released within the last 6 months, synced 2026-12-21 from the live LLM Architecture Gallery.
 # Upstream: rasbt/LLM-architecture-gallery (quarterly snapshot).
+Nemotron Cascade 3 30B-A3B:
+  company: NVIDIA
+  date: '2026-12-18'
+  summary: NVIDIA post-trained Nemotron 3 Nano Base for agentic coding. Cascade 3 keeps the same 52 layers. Only
+    6 use attention, each with 32 query heads and 2 KV heads.
+  scale: 30B total, 3B active (10% active)
+  context_tokens: 1048576
+  vocab_size: 131,072
+  license_name: OpenMDW 1.1
+  decoder_type: Hybrid MoE
+  attention: Mostly Mamba-2 with a few GQA layers using NoPE
+  layer_mix: 6 GQA + 23 Mamba-2 + 23 MoE
+  kv_cache_per_token_bf16: 6 KiB
+  highlight: In each MoE layer, the router selects 6 of 128 experts per token. A shared expert processes every token
+    and has twice the intermediate width of a routed expert (3,712 vs. 1,856). Both use squared ReLU.
+  aa_intelligence_index_v5: null
+  aa_intelligence_index_v4: null
+  fact_sheet: https://sebastianraschka.com/llm-architecture-gallery/models/nemotron-cascade-3-30b-a3b/
+  upstream_image: https://sebastianraschka.com/llm-architecture-gallery/images/architectures/nemotron-cascade-3-30b-a3b.webp
+  ngram_params: 0
+  params: 30000000000
+  kv_bytes_bf16: 6144.0
+  cache_supported: true
+  cache_note: null
+  weight_note: null
+  source: live-gallery-supplement
+  internals:
+    hidden_size: 2688
+    num_layers: 52
+    num_attention_heads: 32
+    num_kv_heads: 2
+    head_dim: 128
+    intermediate_size: 1856
+    moe_intermediate_size: 1856
+    num_experts: 128
+    experts_per_tok: 6
+    shared_experts: 1
+    vocab_size_cfg: 131072
+    max_position_embeddings: 1048576
+    partial_rotary_factor: 1.0
+    rope_theta: 10000
+    model_type: nemotron_h
+    config_source: huggingface-config
+    gated_residual: false
+    qk_norm: false
+    rope_variant: NoPE
+    engram: false
+    norm_type: RMSNorm
+  config_url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/raw/main/config.json
+  slug: nemotron-cascade-3-30b-a3b
+  image: images/architectures/nemotron-cascade-3-30b-a3b.svg
 Muse Glimmer 1.5 30B:
   company: Meta
   date: '2026-12-18'
